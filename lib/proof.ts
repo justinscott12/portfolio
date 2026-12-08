@@ -5,16 +5,16 @@ export interface ProofPoint {
 
 /**
  * Hero proof strip — the four numbers a recruiter should see first. Keep every figure verifiable
- * and update them when they move (as of Oct 12, 2026):
- * - mod downloads: Modrinth creator dashboard / API (Nov 2, 2026: 10,360 across all projects)
- * - election-site users: Google Analytics, 3.8K active users Nov 1–5, 2026 (midterm week; ~2.6K on Nov 4).
- *   Year to date was 5.1K as of Oct 12; GA users don't add across ranges, so don't sum the two.
- * - MCP: npm downloads, last 30 days (201; steady ~6–8/day since the Aug launch spike)
+ * and update them when they move (as of Dec 8, 2026):
+ * - mod downloads: Modrinth API (Dec 8, 2026: 10,517 across 4 projects; Advancement Tracker 6,049)
+ * - election-site users: Google Analytics 30-day view, ~Oct 19 – Nov 18, 2026: 7K active users,
+ *   54K events, 1m 30s average engagement (peak ~2.6K on Nov 4). One date range, so no summing.
+ * - MCP: npm downloads, last 30 days (Nov 8 – Dec 7, 2026: 315)
  * - enterprise: Idemia-NSS since Mar 2022 (intern → software engineer)
  */
 export const proofPoints: ProofPoint[] = [
-  { value: '10,000+', label: 'downloads of my Minecraft mods' },
-  { value: '3,800', label: 'users on my live election-results site in midterm week' },
-  { value: '200+/mo', label: 'npm downloads of my open-source MCP server' },
+  { value: '10,500+', label: 'downloads of my Minecraft mods' },
+  { value: '7,000', label: 'users on my live election site around the 2026 midterms' },
+  { value: '300+/mo', label: 'npm downloads of my open-source MCP server' },
   { value: '4+ yrs', label: 'shipping enterprise software at Idemia-NSS' },
 ];

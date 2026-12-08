@@ -9,8 +9,8 @@ import { prototypes } from './prototypes';
 const HOMEPAGE_FEATURED_IDS = [
   'leasetrace',
   'us-election-tracker',
+  'storm-replay',
   'minecraft-mods',
-  'averylightfx',
 ];
 
 export function getHomepageFeatured(): Project[] {

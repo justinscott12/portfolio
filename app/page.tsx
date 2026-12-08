@@ -13,7 +13,7 @@ import { getAllSkills } from '@/lib/skills';
 export const metadata: Metadata = {
   title: { absolute: 'Justin Scott — AI-Native Full-Stack Engineer' },
   description:
-    'AI-native full-stack engineer: I ship real products by directing AI coding agents like Claude Code, with the system design, UX judgment, and verification to make them production-grade. 10,000+ mod downloads, 5,000+ users, an open-source MCP server.',
+    'AI-native full-stack engineer: I ship real products by directing AI coding agents like Claude Code, with the system design, UX judgment, and verification to make them production-grade. 10,500+ mod downloads, 7,000 users on a live election site, an open-source MCP server.',
   // OpenGraph/Twitter (incl. og.png + url) inherited from the root layout.
 };
 
@@ -270,8 +270,9 @@ export default function Home() {
                 {"Let's talk"}
               </h2>
               <p className="mt-4 text-lg leading-8 text-ink/70 dark:text-paper/70">
-                Always up for talking shop or the right opportunity. Based in
-                Tampa, FL — open to remote and mostly-remote hybrid.
+                Building something and want an engineer who ships it end to end?
+                I'd like to hear about it. Based in St. Petersburg, FL, open to
+                remote work and to small teams around Tampa Bay.
               </p>
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
                 <a href="mailto:jscottwv@gmail.com" className="btn btn-primary">

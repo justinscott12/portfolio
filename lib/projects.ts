@@ -20,9 +20,9 @@ export interface Project {
 }
 
 /*
- * Election-site users from Google Analytics: 3.8K active users Nov 1–5, 2026 (midterm week), 5.1K Jan 1–Oct 12.
- * Other proof figures: mod downloads from
- * Modrinth (Nov 2, 2026: 10,360 across all projects; Advancement Tracker 5,824);
+ * Election-site users from Google Analytics: 7K active users in the 30 days ~Oct 19 – Nov 18, 2026
+ * (1m 30s average engagement). Other proof figures: mod downloads from
+ * Modrinth (Dec 8, 2026: 10,517 across 4 projects; Advancement Tracker 6,049);
  * MCP server listed on npm (0.1.2) and the official MCP Registry.
  * LeaseTrace figures from its evals page (Nov 2, 2026): held-out leases, Opus 5.5 medium, 39 runs.
  * Avery Light FX from Google Analytics (Nov 2, 2026): 1.7K active users in calendar 2025, traffic concentrated Oct–Dec.
@@ -60,11 +60,11 @@ export const projects: Project[] = [
   {
     id: 'us-election-tracker',
     title: 'US Election Tracker',
-    proof: '3,800 users in midterm week, 1m 46s average engagement',
+    proof: '7,000 users in the month of the midterms, 1m 30s average engagement',
     description:
       'Ran live results for the 2026 midterms: 16 Senate, 15 governor and 21 House races refreshed about every 20 seconds from the NPR feed, behind a CDN cache that kept server load flat through the election-night spike. Races are called from the feed, from prediction markets at 99.5%, or by hand. Plus electoral maps for every presidential election since 1928, a demographics map, 51 state hubs, and two quizzes.',
     techStack: ['Next.js', 'TypeScript', 'Interactive SVG maps', 'Prediction-market odds', 'Census & BLS data', 'Netlify'],
-    link: 'https://us-election-tracker.com',
+    // link: 'https://us-election-tracker.com', — restore once the site is back up (Netlify credits reset Dec 21)
     image: '/projects/us-election-tracker.webp',
     imageAlt: 'US Election Tracker live results the day after the 2026 midterms: Senate seats won, control odds, poll closings and called races',
     featured: true,
@@ -72,9 +72,9 @@ export const projects: Project[] = [
   {
     id: 'minecraft-mods',
     title: 'Minecraft Fabric Mods',
-    proof: '10,000+ downloads',
+    proof: '10,500+ downloads, kept current with every Minecraft release',
     description:
-      'Quality-of-life Fabric mods, kept current with each Minecraft release through a Claude Code pipeline I built: a custom skill, an MCP decompiler to diff versions, and my own publishing MCP server.',
+      'Four quality-of-life Fabric mods, kept current with each Minecraft release through a Claude Code pipeline I built: a custom skill, an MCP decompiler to diff versions, and my own publishing MCP server.',
     techStack: ['Java', 'Fabric', 'Mixins', 'Gradle', 'Claude Code', 'MCP'],
     link: 'https://modrinth.com/mod/advancement-tracker',
     linkLabel: 'View on Modrinth',
@@ -97,10 +97,10 @@ export const projects: Project[] = [
   {
     id: 'averylightfx',
     title: 'Avery Light FX',
-    proof: '1,700+ visitors last season',
+    proof: '1,700+ visitors in the 2025 season',
     description:
-      'Info site for a drive-up Halloween and Christmas light show: hours, show status, directions, and Venmo donations for charity. Includes a secured admin panel wired to the show’s xSchedule API.',
-    techStack: ['Next.js', 'TypeScript', 'NextAuth.js', 'xSchedule API', 'Tailwind CSS', 'Netlify'],
+      'Site for a drive-up Halloween and Christmas light show in Morgantown, WV: nightly hours, show status, directions, and Venmo donations for a local charity. One settings file switches the whole site between the Halloween and Christmas themes each season.',
+    techStack: ['Next.js', 'TypeScript', 'Static export', 'Tailwind CSS', 'Google Analytics', 'GitHub Pages'],
     link: 'https://averylightfx.com/',
     image: '/projects/averylightfx.webp',
     imageAlt: 'Avery Light FX — Halloween light show site with show hours and the FM station for music',

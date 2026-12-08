@@ -19,6 +19,17 @@ export interface Prototype {
 
 export const prototypes: Prototype[] = [
   {
+    id: 'tee-alert',
+    title: 'Tee Alert',
+    proof: 'In daily use for my own tee times',
+    description:
+      "Watches my St. Pete municipal golf course's public tee sheet and pings my phone the moment a cancellation opens a time I want. An Expo app sets the window; a GitHub Actions poller checks every minute with backoff on errors and pushes alerts through ntfy, so it works with the phone locked.",
+    techStack: ['TypeScript', 'Expo', 'React Native', 'GitHub Actions', 'ntfy', 'Polling + backoff'],
+    githubLink: 'https://github.com/justinscott12/tee-alert',
+    kicker: 'Personal tool',
+    featured: true,
+  },
+  {
     id: 'world-wide-canvas',
     title: 'World Wide Canvas',
     proof: '65 unit tests · open source',
@@ -41,7 +52,7 @@ export const prototypes: Prototype[] = [
     id: 'beat-sync-clips',
     title: 'Beat-Sync Clips',
     description:
-      'Hosted SaaS — "one video from your clips, cut to the beat." Upload a track plus video clips, librosa transient detection drives cut points, FFmpeg renders a single MP4 (9:16 or original aspect) with optional flash/zoom on cuts. Next.js + Tailwind frontend with Clerk auth, FastAPI backend handing off to RQ + Redis workers, Postgres for state, S3-compatible object storage, Stripe Checkout + webhooks, and slowapi rate limits.',
+      'SaaS prototype: "one video from your clips, cut to the beat." Upload a track plus video clips, librosa transient detection drives cut points, FFmpeg renders a single MP4 (9:16 or original aspect) with optional flash/zoom on cuts. Next.js + Tailwind frontend with Clerk auth, FastAPI backend handing off to RQ + Redis workers, Postgres for state, S3-compatible object storage, Stripe Checkout + webhooks, and slowapi rate limits.',
     techStack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'FastAPI', 'Python', 'PostgreSQL', 'Redis', 'RQ', 'FFmpeg', 'librosa', 'Stripe', 'Clerk', 'S3'],
     featured: true,
   },
@@ -79,7 +90,7 @@ export const prototypes: Prototype[] = [
   {
     id: 'pdftoolkit',
     title: 'PDF Toolkit',
-    description: 'Free, privacy-focused PDF toolkit web application with 10+ tools including merge, split, compress, rotate, extract pages, watermark, and convert operations. All PDF processing happens client-side in the browser for complete privacy - files never leave the user\'s device. Built with Next.js 16, features SEO optimization, Google AdSense integration, and responsive design.',
+    description: 'Free, privacy-focused PDF toolkit web application with 10+ tools including merge, split, compress, rotate, extract pages, watermark, and convert operations. All PDF processing happens client-side in the browser for complete privacy - files never leave the user\'s device. Built with Next.js 16 and designed for search and phones.',
     techStack: ['Next.js 16', 'TypeScript', 'React 19', 'pdf-lib', 'pdfjs-dist', 'jspdf', 'Tailwind CSS', 'shadcn/ui'],
     featured: true,
   },
