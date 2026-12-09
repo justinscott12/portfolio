@@ -56,9 +56,11 @@ export default function Hero() {
           </p>
 
           <p className="rise rise-3 mt-5 max-w-2xl text-base leading-7 text-ink/60 dark:text-paper/60">
-            Software engineer at Idemia-NSS (Angular, Spring Boot, PostgreSQL)
-            by day. The rest of the time I ship my own products with Claude
-            Code — and build the skills and MCP tooling that make it faster.
+            I didn&apos;t fall in love with the process of coding. I fell in love
+            with making software. AI agents let me spend my time on what to
+            build and whether it works. At Idemia-NSS I use Claude Code and
+            Amazon Kiro every day; on my own time I ship products and build the
+            MCP tooling that makes agents faster.
           </p>
 
           <p className="rise rise-3 mt-4 flex items-center gap-1.5 text-sm font-medium text-ink/60 dark:text-paper/60">

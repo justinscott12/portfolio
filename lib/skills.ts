@@ -17,6 +17,7 @@ export const skills: SkillCategory[] = [
       'Agentic workflows (LangGraph)',
       'RAG',
       'Anthropic & OpenAI APIs',
+      'Amazon Kiro (spec-driven)',
       'Cursor',
     ],
   },
