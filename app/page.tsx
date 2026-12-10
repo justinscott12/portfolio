@@ -17,7 +17,7 @@ import { getAllSkills } from '@/lib/skills';
 export const metadata: Metadata = {
   title: { absolute: 'Justin Scott — AI Engineer' },
   description:
-    'I ship LLM features and agents, and prove they work with evals before a customer relies on them. LeaseTrace: 97% precision and recall on 13 held-out leases, 0 fabricated citations. 4+ years at Idemia-NSS. Open to software, AI and forward deployed engineering roles, remote or hybrid.',
+    'I ship LLM features and agents, and prove they work with evals before a customer relies on them. LeaseTrace: 97% precision and recall on 13 held-out leases, 0 fabricated citations. 4+ years at Idemia-NSS.',
   alternates: { canonical: '/' },
   // OpenGraph/Twitter (incl. og.png + url) inherited from the root layout.
 };
@@ -351,17 +351,15 @@ export default function Home() {
                 Contact
               </div>
               <h2 className="mt-4 font-display text-4xl font-bold tracking-tight text-ink dark:text-paper sm:text-5xl">
-                Hiring a software or AI engineer?
+                Get in touch
               </h2>
               <p className="mt-4 text-lg leading-8 text-ink/70 dark:text-paper/70">
-                I&apos;m open to software engineer, AI engineer and forward
-                deployed engineer roles, especially on teams building agents or
-                LLM features.
-                Remote, or hybrid from St. Petersburg, FL.
+                Questions about LeaseTrace, Prospector or my MCP servers, or
+                want to talk about building agents and evals? Email me.
               </p>
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
                 <a href={CONTACT_MAILTO} className="btn btn-primary">
-                  <MailIcon /> Email me about a role
+                  <MailIcon /> Email me
                 </a>
                 <a
                   href="https://www.linkedin.com/in/justin-scott12"

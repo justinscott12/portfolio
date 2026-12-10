@@ -36,7 +36,7 @@ export default function Hero() {
         <div className="max-w-3xl">
           <div className="rise flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-accent-strong dark:text-accent-soft">
             <span className="h-px w-6 bg-accent" aria-hidden="true" />
-            Open to SWE, AI and FDE roles · Remote or hybrid
+            Software and AI engineering
           </div>
 
           <h1 className="rise rise-1 mt-5 font-display text-5xl font-bold tracking-tight text-ink dark:text-paper sm:text-6xl">
@@ -71,7 +71,7 @@ export default function Hero() {
 
           <div className="rise rise-4 mt-8 flex flex-wrap items-center gap-3">
             <a href={CONTACT_MAILTO} className="btn btn-primary">
-              Email me about a role
+              Email me
             </a>
             <a href="/projects/leasetrace" className="btn btn-secondary">
               Read the LeaseTrace case study

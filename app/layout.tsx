@@ -25,10 +25,9 @@ export const metadata: Metadata = {
     template: "%s | Justin Scott",
   },
   description:
-    "I ship LLM features and agents, and prove they work with evals before a customer relies on them. LeaseTrace: 97% precision and recall on 13 held-out leases, 0 fabricated citations. about 7,000 users on an election-results site around the 2026 midterms, 10,500+ mod downloads. Open to software, AI and forward deployed engineering roles.",
+    "I ship LLM features and agents, and prove they work with evals before a customer relies on them. LeaseTrace: 97% precision and recall on 13 held-out leases, 0 fabricated citations. about 7,000 users on an election-results site around the 2026 midterms, 10,500+ mod downloads.",
   keywords: [
     "Justin Scott",
-    "Forward Deployed Engineer",
     "AI Engineer",
     "LLM Evals",
     "Agents",
@@ -58,7 +57,7 @@ export const metadata: Metadata = {
     siteName: "Justin Scott",
     title: "Justin Scott — AI Engineer",
     description:
-      "I ship LLM features and agents, and prove they work with evals before a customer relies on them. Open to software, AI and forward deployed engineering roles, remote or hybrid.",
+      "I ship LLM features and agents, and prove they work with evals before a customer relies on them.",
     images: [
       {
         url: "/og.png",
@@ -72,7 +71,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Justin Scott — AI Engineer",
     description:
-      "I ship LLM features and agents, and prove they work with evals before a customer relies on them. Open to software, AI and forward deployed engineering roles, remote or hybrid.",
+      "I ship LLM features and agents, and prove they work with evals before a customer relies on them.",
     images: ["/og.png"],
   },
   robots: {

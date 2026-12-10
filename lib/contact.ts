@@ -2,5 +2,5 @@
 export const CONTACT_EMAIL = 'jscottwv@gmail.com';
 
 export const CONTACT_MAILTO = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
-  'Engineering role',
+  'Hello from justin-scott.dev',
 )}`;

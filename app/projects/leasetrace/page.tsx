@@ -226,7 +226,7 @@ export default function LeaseTraceCaseStudyPage() {
       </div>
 
       <p className="mt-10 border-t border-line-light pt-6 text-sm text-ink/70 dark:border-line dark:text-paper/70">
-        I&apos;m open to software, AI and forward deployed engineering roles, remote or hybrid.{' '}
+        Questions about LeaseTrace?{' '}
         <a href={CONTACT_MAILTO} className="link-accent">
           {CONTACT_EMAIL}
         </a>
