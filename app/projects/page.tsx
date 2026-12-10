@@ -8,8 +8,22 @@ import { getAllPrototypes } from '@/lib/prototypes';
 export const metadata: Metadata = {
   title: 'Projects',
   description:
-    'The full portfolio — live products and open-source tools with real users, plus AI, RAG, and agentic prototypes Justin Scott has designed, built, and shipped.',
-  // OpenGraph/Twitter (incl. og.png + url) inherited from the root layout.
+    'Everything Justin Scott has built: LLM systems with measured accuracy, agents and MCP servers, live products with real users, and prototypes.',
+  alternates: { canonical: '/projects' },
+  openGraph: {
+    title: 'Projects | Justin Scott',
+    description:
+      'LLM systems with measured accuracy, agents and MCP servers, live products with real users, and prototypes.',
+    url: '/projects',
+    images: ['/og.png'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Projects | Justin Scott',
+    description:
+      'LLM systems with measured accuracy, agents and MCP servers, live products with real users, and prototypes.',
+    images: ['/og.png'],
+  },
 };
 
 function ArrowUpRight() {
@@ -46,7 +60,7 @@ export default function ProjectsPage() {
             as="h1"
             eyebrow="Projects"
             title="Everything I've built"
-            subtitle="Live products and published tools up top, then the prototypes and experiments where I push new stacks, AI patterns, and agentic tooling."
+            subtitle="Live products and published tools first, then prototypes and experiments."
           />
         </div>
       </section>

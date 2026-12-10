@@ -1,17 +1,33 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import SectionHeader from '@/components/SectionHeader';
+import { CONTACT_EMAIL, CONTACT_MAILTO } from '@/lib/contact';
 
 export const metadata: Metadata = {
   title: 'Case study: LeaseTrace, an AI lease checker you can measure',
   description:
     'How I rebuilt a Florida lease checker so that its quality is a number instead of a feeling: the model only extracts facts, code applies the statute, and a labeled set of leases scores every change.',
+  alternates: { canonical: '/projects/leasetrace' },
+  openGraph: {
+    title: 'Case study: LeaseTrace, an AI lease checker you can measure',
+    description:
+      'The model only extracts facts, code applies the statute, and held-out leases score every change: 97% precision and recall, 0 fabricated citations.',
+    url: '/projects/leasetrace',
+    images: ['/projects/leasetrace.webp'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Case study: LeaseTrace, an AI lease checker you can measure',
+    description:
+      'The model only extracts facts, code applies the statute, and held-out leases score every change: 97% precision and recall, 0 fabricated citations.',
+    images: ['/projects/leasetrace.webp'],
+  },
 };
 
 const SITE = 'https://justinscott12.github.io/leasetrace/';
 
 const STATS = [
-  { value: '97%', label: 'precision and recall on held-out leases' },
+  { value: '97%', label: 'precision and recall on 13 held-out leases' },
   { value: '0', label: 'fabricated citations in 39 held-out runs' },
   { value: '$0.07', label: 'per audit on Claude Opus 5.5' },
   { value: '$0', label: 'cost to me per visitor' },
@@ -20,6 +36,12 @@ const STATS = [
 function H2({ children }: { children: React.ReactNode }) {
   return (
     <h2 className="mt-14 text-2xl font-bold tracking-tight text-ink dark:text-paper">{children}</h2>
+  );
+}
+
+function H3({ children }: { children: React.ReactNode }) {
+  return (
+    <h3 className="mt-8 text-lg font-bold tracking-tight text-ink dark:text-paper">{children}</h3>
   );
 }
 
@@ -72,7 +94,7 @@ export default function LeaseTraceCaseStudyPage() {
         ))}
       </dl>
 
-      <H2>Version 1 looked right</H2>
+      <H2>The problem</H2>
       <P>
         The first version, LegalTrace, was an agent pipeline that read a lease and wrote findings with statute
         citations. The output was convincing. It was also checking commercial leases against a part of the
@@ -81,11 +103,13 @@ export default function LeaseTraceCaseStudyPage() {
         it.
       </P>
       <P>
-        I started over with one rule: <Strong>every quality claim has to be a number from leases the system
+        That is the general problem with LLM features: output that reads well is not evidence that it is
+        right. I started over with one rule: <Strong>every quality claim has to be a number from leases the system
         wasn&apos;t tuned on.</Strong>
       </P>
 
-      <H2>The model reads; code decides</H2>
+      <H2>What I built</H2>
+      <H3>The model reads; code decides</H3>
       <P>
         The model never judges legality. Claude reads the lease and returns 21 facts (how the deposit is
         held, notice periods, entry hours, waiver clauses and so on), each with a quote copied from the lease.
@@ -111,7 +135,8 @@ export default function LeaseTraceCaseStudyPage() {
         ]}
       />
 
-      <H2>Making it measurable</H2>
+      <H2>How I checked it works</H2>
+      <H3>A labeled test set, split before tuning</H3>
       <P>
         I wrote 22 fictional Florida leases with labels for every problem in them, plus 35 compliant clauses
         built to look like violations, and split them into tuning and held-out sets. A finding only counts if
@@ -127,7 +152,7 @@ export default function LeaseTraceCaseStudyPage() {
         rule was wrong.
       </P>
 
-      <H2>When 100% is the wrong answer</H2>
+      <H3>When 100% is the wrong answer</H3>
       <P>
         After those fixes the held-out leases scored 100%, identically on every run. That didn&apos;t mean
         the system was perfect. It meant the test had stopped measuring anything: I&apos;d written short
@@ -137,10 +162,11 @@ export default function LeaseTraceCaseStudyPage() {
         So I built a hard set: long leases assembled from realistic boilerplate, with the problems buried
         where real forms put them. They hide in a list of reasons the landlord may enter, behind
         &ldquo;unless otherwise required by law&rdquo;, in a later section than the deposit terms, or in a
-        scanned layout. On those, the held-out score dropped to 92.9%, which is a more honest number.
+        scanned layout. On the four held-out hard leases the score dropped to 92.9%, which is a more honest
+        number. Across all 13 held-out leases it is 97%.
       </P>
 
-      <H2>The failure I left in</H2>
+      <H3>The failure I left in</H3>
       <P>
         One held-out lease ends a month-to-month tenancy with notice &ldquo;by the 15th, effective at the
         end of that month&rdquo;. In every run the model worked out that this means 13 to 16 days, but the
@@ -153,7 +179,13 @@ export default function LeaseTraceCaseStudyPage() {
         as a known failure.
       </P>
 
-      <H2>Cost and model choice</H2>
+      <H2>The result</H2>
+      <P>
+        <Strong>97% precision and recall on 13 held-out leases</Strong> (100% on the nine short ones, 92.9% on
+        the four hard ones), scored strictly: right rule, right subsection, right clause, right severity, three
+        runs each. <Strong>No fabricated citations</Strong>, because the model has no way to produce one.
+      </P>
+      <H3>Cost and model choice</H3>
       <P>
         I ran the held-out leases on cheaper models and lower effort settings. Opus 5.5 at medium effort was
         the most accurate at about 7 cents an audit. Haiku 5.5 came within a few points at a third of a cent,
@@ -175,23 +207,30 @@ export default function LeaseTraceCaseStudyPage() {
       <div className="mt-14 flex flex-wrap gap-3">
         <a
           href={`${SITE}#/audit/mixed`}
-          className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white hover:bg-accent-hover"
+          className="btn btn-primary"
         >
           Watch an audit
         </a>
         <a
           href={`${SITE}#/evals`}
-          className="rounded-lg border border-line-light px-4 py-2 text-sm font-semibold text-ink hover:border-accent dark:border-line dark:text-paper"
+          className="btn btn-secondary"
         >
           See the evals
         </a>
         <Link
           href="/projects"
-          className="rounded-lg border border-line-light px-4 py-2 text-sm font-semibold text-ink hover:border-accent dark:border-line dark:text-paper"
+          className="btn btn-secondary"
         >
           More projects
         </Link>
       </div>
+
+      <p className="mt-10 border-t border-line-light pt-6 text-sm text-ink/70 dark:border-line dark:text-paper/70">
+        I&apos;m looking for a forward deployed or AI engineer role, remote or hybrid.{' '}
+        <a href={CONTACT_MAILTO} className="link-accent">
+          {CONTACT_EMAIL}
+        </a>
+      </p>
     </article>
   );
 }
