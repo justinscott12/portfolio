@@ -17,7 +17,7 @@ import { getAllSkills } from '@/lib/skills';
 export const metadata: Metadata = {
   title: { absolute: 'Justin Scott — AI Engineer' },
   description:
-    'I ship LLM features and agents, and prove they work with evals before a customer relies on them. LeaseTrace: 97% precision and recall on held-out leases, 0 fabricated citations. 4+ years at Idemia-NSS. Open to forward deployed and AI engineer roles, remote or hybrid.',
+    'I ship LLM features and agents, and prove they work with evals before a customer relies on them. LeaseTrace: 97% precision and recall on held-out leases, 0 fabricated citations. 4+ years at Idemia-NSS. Open to software, AI and forward deployed engineering roles, remote or hybrid.',
   alternates: { canonical: '/' },
   // OpenGraph/Twitter (incl. og.png + url) inherited from the root layout.
 };
@@ -358,11 +358,12 @@ export default function Home() {
                 Contact
               </div>
               <h2 className="mt-4 font-display text-4xl font-bold tracking-tight text-ink dark:text-paper sm:text-5xl">
-                Hiring an FDE or AI engineer?
+                Hiring a software or AI engineer?
               </h2>
               <p className="mt-4 text-lg leading-8 text-ink/70 dark:text-paper/70">
-                I&apos;m looking for a forward deployed engineer or AI engineer
-                role, ideally at a startup building agents or LLM features.
+                I&apos;m open to software engineer, AI engineer and forward
+                deployed engineer roles, especially on teams building agents or
+                LLM features.
                 Remote, or hybrid from St. Petersburg, FL.
               </p>
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
