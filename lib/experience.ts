@@ -25,7 +25,7 @@ export const experiences: Experience[] = [
        * A disclosure review (Dec 2026) removed exact counts, date ranges, deletions, the customer's
        * legacy-data failure and product-identifying detail. Keep multipliers and methods only.
        * Style: 'Bold label: scope and result' (ExperienceCard bolds the text before the first colon).
-       * The homepage shows the first 6 bullets for this role (EXPERIENCE_BULLET_LIMIT in app/page.tsx).
+       * The homepage shows every bullet, in this order.
        */
       'Led a legacy data migration end to end: Owned the move of over a million legacy records into a new platform, from ingest and bad-data cleanup to fixing the tooling and process problems along the way, reaching near-full completion in four months',
       'Closed a source-data gap: Caught incomplete source data during validation and drove a full re-export that substantially expanded the historical data available to migrate',

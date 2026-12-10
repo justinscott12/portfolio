@@ -45,9 +45,6 @@ const WORK_STEPS = [
   },
 ];
 
-/** Homepage shows up to this many bullets per role (room for new Idemia achievements). */
-const EXPERIENCE_BULLET_LIMIT = 6;
-
 function ArrowRight() {
   return (
     <svg
@@ -286,11 +283,7 @@ export default function Home() {
           </div>
           <ol data-reveal data-reveal-delay="1" className="mt-10 max-w-3xl">
             {experiences.map((experience) => (
-              <ExperienceCard
-                key={experience.id}
-                experience={experience}
-                limit={EXPERIENCE_BULLET_LIMIT}
-              />
+              <ExperienceCard key={experience.id} experience={experience} />
             ))}
           </ol>
         </div>
