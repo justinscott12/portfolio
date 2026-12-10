@@ -28,7 +28,7 @@ export const experiences: Experience[] = [
        * The homepage shows every bullet, in this order.
        */
       "Ship with AI agents daily: I build with Amazon Kiro at about twice my team's expected sprint output, and wrote a Kiro hook that reviews the team's merge requests. Every change still goes through team review, testing and release, and engineering leadership has pointed to how quickly I adopted AI-assisted development",
-      'Owned a hardware-integrated feature from design to deployment: Ran the hardware investigation and solution design for controlling physical devices in an access-control product, then built the relay service, an event-driven detection microservice and the queuing behind it, and led end-to-end testing ahead of a customer deployment',
+      'Owned a hardware-integrated feature end to end: Ran the hardware investigation and solution design for controlling physical devices in an access-control product, then built it across the stack (database tables, REST APIs, Angular screens, a relay service and an event-driven detection microservice with queuing) and led end-to-end testing ahead of a customer deployment',
       'Led a legacy data migration end to end: Owned the move of over a million legacy records into a new platform, from ingest and bad-data cleanup to fixing the tooling and process problems along the way, reaching near-full completion. Caught gaps in the source data during validation and drove a re-export that substantially expanded the historical data available to migrate',
       'Scaled ingestion about 6x: Redesigned the ingestion path to raise migration throughput about 6x, and cut a key database check from over an hour to seconds',
       'Led production investigations: Took on hard production issues, from slow transactions to results that did not match expectations to workflows that stalled, and traced each to its root cause and fix',
@@ -47,7 +47,7 @@ export const experiences: Experience[] = [
     type: 'Onsite · alongside my last two years at WVU, then hired full-time',
     achievements: [
       'Rebuilt the CI/CD pipeline: Rebuilt the Jenkins pipeline as modular, reusable stages, cutting build, test and deploy time by about 70% and making new pipelines quicker to set up',
-      'Integrated field hardware: Connected multiple vendors\' devices to the platform and built the REST APIs and persistence layer that manage them and their configuration, so the product is not tied to one hardware vendor',
+      'Integrated field hardware: Connected multiple vendors\' devices to the platform behind a common device-management layer, so the product is not tied to one hardware vendor',
       'Hardened the UI and dependencies: Added feature flags, role-based page access, and responsive-design and accessibility fixes to the Angular UI; cleaned up dependency risk and improved how credentials are handled',
       'Modernized the mobile apps: Updated cross-platform mobile apps to current Android and iOS SDKs, including a third-party SDK, and set up local builds for both platforms',
       'Supported deployment and operations: Updated installer scripts, configured Docker containers and built a logging-level configuration service',
