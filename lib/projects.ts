@@ -46,7 +46,7 @@ export const projects: Project[] = [
   {
     id: 'leasetrace',
     title: 'LeaseTrace',
-    proof: '97% precision and recall on held-out leases, 0 fabricated citations',
+    proof: '0 fabricated citations across 39 eval runs, about $0.07 an audit',
     description:
       'Checks a Florida residential lease against the landlord-tenant statute, clause by clause. Claude extracts facts with a quote for each; rules I wrote from the statute decide what is illegal, so every finding links to the lease text and the exact subsection. Measured on 13 held-out leases, with recorded audits that replay for free.',
     fde: {
@@ -94,7 +94,7 @@ export const projects: Project[] = [
   {
     id: 'us-election-tracker',
     title: 'US Election Tracker',
-    proof: '7,000 users in the month of the midterms, 1m 30s average engagement',
+    proof: 'About 7,000 users in the 30 days around the midterms, 1m 30s average engagement',
     description:
       'Ran live results for the 2026 midterms: 16 Senate, 15 governor and 21 House races refreshed about every 20 seconds from the NPR feed, behind a CDN cache that kept server load flat through the election-night spike. Races are called from the feed, from prediction markets at 99.5%, or by hand. Plus electoral maps for every presidential election since 1928, a demographics map, 51 state hubs, and two quizzes.',
     fde: {
@@ -104,7 +104,7 @@ export const projects: Project[] = [
         'Results from the NPR feed about every 20 seconds behind a CDN cache. Races are called from the feed, from prediction markets at 99.5%, or by hand.',
       checked:
         'Load tests before launch took p95 from 1.6 s to 102 ms, plus a phone and desktop screenshot audit in light and dark.',
-      result: '7,000 users in the month around election day, 1m 30s average engagement.',
+      result: 'About 7,000 users in the 30 days around the midterms, 1m 30s average engagement.',
     },
     techStack: ['Next.js', 'TypeScript', 'Interactive SVG maps', 'Prediction-market odds', 'Census & BLS data', 'Netlify'],
     // link: 'https://us-election-tracker.com', — restore once the site is back up (Netlify credits reset Dec 21)

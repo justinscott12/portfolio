@@ -27,11 +27,11 @@ export const experiences: Experience[] = [
        * Style: 'Bold label: scope and result' (ExperienceCard bolds the text before the first colon).
        * The homepage shows every bullet, in this order.
        */
-      "Shipped with AI agents daily: Build with Amazon Kiro at about twice my team's expected sprint output, and built a Kiro hook that reviews the team's merge requests. Every change still goes through team review, testing and release, and engineering leadership has pointed to how quickly I adopted AI-assisted development",
-      'Led a legacy data migration end to end: Owned the move of over a million legacy records into a new platform, from ingest and bad-data cleanup to fixing the tooling and process problems along the way, reaching near-full completion in four months. Caught incomplete source data during validation and drove a full re-export that substantially expanded the historical data available to migrate',
+      "Ship with AI agents daily: I build with Amazon Kiro at about twice my team's expected sprint output, and wrote a Kiro hook that reviews the team's merge requests. Every change still goes through team review, testing and release, and engineering leadership has pointed to how quickly I adopted AI-assisted development",
+      'Led a legacy data migration end to end: Owned the move of over a million legacy records into a new platform, from ingest and bad-data cleanup to fixing the tooling and process problems along the way, reaching near-full completion. Caught gaps in the source data during validation and drove a re-export that substantially expanded the historical data available to migrate',
       'Scaled ingestion about 6x: Redesigned the ingestion path to raise migration throughput about 6x, and cut a key database check from over an hour to seconds',
       'Led production investigations: Took on hard production issues, from slow transactions to results that did not match expectations to workflows that stalled, and traced each to its root cause and fix',
-      'Ran production changes safely: Put every production change behind dry runs, reconciled counts, test cases first and backups; added automatic safeguards that pause the migration to protect live systems; and wrote the runbooks and handoff that let a teammate keep it running while I was out',
+      'Ran production changes safely: Required dry runs, reconciled counts, tests written first and backups for every production change; added automatic safeguards that pause the migration to protect live systems; and wrote the runbooks and handoff that let a teammate keep it running while I was out',
       'Partnered across teams and with program management: Brought scope and policy questions to the people who owned them, with the data they needed to decide, and helped another team diagnose a recurring workflow failure, handing over the root cause and the fix',
       'Built records-platform features: Advanced search (PostgreSQL views, range and wildcard queries), new request workflows with retry handling, administrator tools with audit trails, and single sign-on integration',
       'Built hardware-integrated services: Designed event-driven microservices that drive physical devices, from the hardware investigation through end-to-end testing before a customer deployment',
@@ -44,14 +44,13 @@ export const experiences: Experience[] = [
     startDate: 'Mar 2022',
     endDate: 'Apr 2024',
     location: 'Morgantown, WV',
-    type: 'Onsite',
+    type: 'Onsite · alongside my last two years at WVU, then hired full-time',
     achievements: [
       'Rebuilt the CI/CD pipeline: Rebuilt the Jenkins pipeline as modular, reusable stages, cutting build, test and deploy time by about 70% and making new pipelines quicker to set up',
       'Integrated peripheral hardware: Brought physical devices into the platform, and built the REST APIs and persistence layer to manage them',
       'Hardened the UI and dependencies: Added feature flags, role-based page access, and responsive-design and accessibility fixes to the Angular UI; cleaned up dependency risk and improved how credentials are handled',
-      'Modernized the mobile apps: Updated cross-platform mobile apps to current Android and iOS SDKs, including a vendor capture SDK, and set up local builds for both platforms',
+      'Modernized the mobile apps: Updated cross-platform mobile apps to current Android and iOS SDKs, including a third-party SDK, and set up local builds for both platforms',
       'Supported deployment and operations: Updated installer scripts, configured Docker containers and built a logging-level configuration service',
-      'Interned for two years alongside school: Worked through my last two years at West Virginia University, which turned into a full-time role',
     ],
   },
   {

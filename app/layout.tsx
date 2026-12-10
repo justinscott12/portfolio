@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s | Justin Scott",
   },
   description:
-    "I ship LLM features and agents, and prove they work with evals before a customer relies on them. LeaseTrace: 97% precision and recall on held-out leases, 0 fabricated citations. 7,000 users on a live election site, 10,500+ mod downloads. Open to software, AI and forward deployed engineering roles.",
+    "I ship LLM features and agents, and prove they work with evals before a customer relies on them. LeaseTrace: 97% precision and recall on 13 held-out leases, 0 fabricated citations. about 7,000 users on an election-results site around the 2026 midterms, 10,500+ mod downloads. Open to software, AI and forward deployed engineering roles.",
   keywords: [
     "Justin Scott",
     "Forward Deployed Engineer",
@@ -42,7 +42,6 @@ export const metadata: Metadata = {
     "MCP",
     "Next.js",
     "TypeScript",
-    "Spring Boot",
     "FastAPI",
     "React Native",
     "Expo",
@@ -65,7 +64,7 @@ export const metadata: Metadata = {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "Justin Scott, software engineer for LLM features and agents. 97% precision and recall on held-out leases, 7,000 election-site users, 10,500+ mod downloads.",
+        alt: "Justin Scott, AI engineer who ships LLM features and agents. 97% precision and recall on 13 held-out leases, 7,000 election-site users, 10,500+ mod downloads.",
       },
     ],
   },
@@ -108,7 +107,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Person",
               name: "Justin Scott",
-              jobTitle: "Software Engineer",
+              jobTitle: "AI Engineer",
               email: "jscottwv@gmail.com",
               url: "https://justin-scott.dev",
               address: {
@@ -127,7 +126,7 @@ export default function RootLayout({
                 name: "West Virginia University",
               },
               description:
-                "Software engineer who ships LLM features and agents and proves they work with evals. 4+ years at Idemia-NSS. TypeScript, Python, Java.",
+                "AI engineer who ships LLM features and agents and proves they work with evals. 4+ years at Idemia-NSS. TypeScript and Python.",
             }),
           }}
         />

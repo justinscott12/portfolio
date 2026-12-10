@@ -16,7 +16,7 @@ export const skills: SkillCategory[] = [
       'LangGraph (fan-out, interrupts, checkpoints)',
       'MCP server development',
       'Claude Code (skills, subagents, hooks)',
-      'Amazon Kiro (spec-driven)',
+      'Amazon Kiro (spec-driven development)',
       'RAG',
     ],
   },

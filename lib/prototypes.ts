@@ -77,7 +77,7 @@ export const prototypes: Prototype[] = [
     id: 'otto',
     title: 'Otto — Vehicle Maintenance',
     description:
-      'B2C mobile-first app (Expo) + Fastify API for car maintenance reminders and service history. Decodes VINs via NHTSA vPIC, runs an offline SQLite garage with a calibration wizard, supports due-by-mileage AND due-by-date logic, local notifications, and receipt photos. Optional cloud sync, Stripe Pro tier, and PDF export. Monorepo with shared Zod schemas between mobile and API.',
+      'A mobile app that tracks car maintenance by mileage and by date. It decodes VINs from the federal vehicle database, keeps an offline garage on the phone, and syncs to an API that shares its schemas with the app.',
     techStack: ['TypeScript', 'Expo', 'React Native', 'Fastify', 'SQLite', 'Zod', 'Stripe', 'AWS S3'],
     featured: true,
   },
@@ -85,7 +85,7 @@ export const prototypes: Prototype[] = [
     id: 'beat-sync-clips',
     title: 'Beat-Sync Clips',
     description:
-      'SaaS prototype: "one video from your clips, cut to the beat." Upload a track plus video clips, librosa transient detection drives cut points, FFmpeg renders a single MP4 (9:16 or original aspect) with optional flash/zoom on cuts. Next.js + Tailwind frontend with Clerk auth, FastAPI backend handing off to RQ + Redis workers, Postgres for state, S3-compatible object storage, Stripe Checkout + webhooks, and slowapi rate limits.',
+      'Upload a song and some clips and get one video cut to the beat. Beat detection picks the cut points, FFmpeg renders the MP4, and background workers handle the rendering behind a FastAPI backend.',
     techStack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'FastAPI', 'Python', 'PostgreSQL', 'Redis', 'RQ', 'FFmpeg', 'librosa', 'Stripe', 'Clerk', 'S3'],
     featured: true,
   },
@@ -101,7 +101,7 @@ export const prototypes: Prototype[] = [
     id: 'monthly-money',
     title: 'Monthly Money',
     description:
-      'Local-first CLI + web UI that turns one month of bank statements into a report card. Upload PDF or CSV statements, enter income, get F → S letter grades per spending category and savings rate. Claude (no GPT) parses the statements and categorizes rows; grading itself is deterministic against a YAML benchmarks file so results are reproducible.',
+      'Local-first CLI + web UI that turns one month of bank statements into a report card. Upload PDF or CSV statements, enter income, get F → S letter grades per spending category and savings rate. Claude parses the statements and categorizes rows; grading itself is deterministic against a YAML benchmarks file so results are reproducible.',
     techStack: ['Node.js', 'TypeScript', 'Claude', 'PDF Parsing', 'YAML', 'CLI', 'Web UI'],
     featured: true,
   },

@@ -8,7 +8,7 @@ import { getAllPrototypes } from '@/lib/prototypes';
 export const metadata: Metadata = {
   title: 'Projects',
   description:
-    'Everything Justin Scott has built: LLM systems with measured accuracy, agents and MCP servers, live products with real users, and prototypes.',
+    'Selected projects: LLM systems with measured accuracy, agents and MCP servers, shipped products with real users, and prototypes.',
   alternates: { canonical: '/projects' },
   openGraph: {
     title: 'Projects | Justin Scott',
@@ -59,7 +59,7 @@ export default function ProjectsPage() {
           <SectionHeader
             as="h1"
             eyebrow="Projects"
-            title="Everything I've built"
+            title="Selected projects"
             subtitle="Live products and published tools first, then prototypes and experiments."
           />
         </div>
@@ -69,7 +69,7 @@ export default function ProjectsPage() {
       <section className="border-b border-line-light dark:border-line">
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
           <h2 className="text-xs font-semibold uppercase tracking-[0.14em] text-ink/60 dark:text-paper/60">
-            Live &amp; published
+            Shipped &amp; published
           </h2>
           <div
             data-reveal

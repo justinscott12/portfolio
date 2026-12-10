@@ -15,8 +15,8 @@ export interface ProofPoint {
  *   (leasetrace README / evals page, Nov 2, 2026)
  */
 export const proofPoints: ProofPoint[] = [
-  { value: '97%', label: 'precision and recall on held-out leases for LeaseTrace, my Claude lease checker' },
-  { value: '7,000', label: 'users on my live election-results site around the 2026 midterms' },
+  { value: '97%', label: 'precision and recall on 13 held-out leases for LeaseTrace, my Claude lease checker' },
+  { value: '7,000', label: 'users on my election-results site in the 30 days around the 2026 midterms' },
   { value: '10,500+', label: 'downloads of mods I keep current with a Claude Code and MCP pipeline' },
   { value: '~2x', label: "my team's expected sprint velocity at Idemia-NSS, building with Amazon Kiro" },
 ];

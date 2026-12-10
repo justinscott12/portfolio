@@ -17,7 +17,7 @@ import { getAllSkills } from '@/lib/skills';
 export const metadata: Metadata = {
   title: { absolute: 'Justin Scott — AI Engineer' },
   description:
-    'I ship LLM features and agents, and prove they work with evals before a customer relies on them. LeaseTrace: 97% precision and recall on held-out leases, 0 fabricated citations. 4+ years at Idemia-NSS. Open to software, AI and forward deployed engineering roles, remote or hybrid.',
+    'I ship LLM features and agents, and prove they work with evals before a customer relies on them. LeaseTrace: 97% precision and recall on 13 held-out leases, 0 fabricated citations. 4+ years at Idemia-NSS. Open to software, AI and forward deployed engineering roles, remote or hybrid.',
   alternates: { canonical: '/' },
   // OpenGraph/Twitter (incl. og.png + url) inherited from the root layout.
 };
@@ -181,7 +181,7 @@ export default function Home() {
           <div data-reveal>
             <SectionHeader
               eyebrow="Products"
-              title="Shipped and used"
+              title="Shipped"
             />
           </div>
           <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
@@ -217,7 +217,7 @@ export default function Home() {
             <SectionHeader
               eyebrow="How I work"
               title="How I work with AI agents"
-              subtitle="Amazon Kiro at work, Claude Code on my own projects. The practice is the same with both."
+              subtitle="The same practice at work and on my own projects."
             />
           </div>
 
