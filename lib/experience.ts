@@ -40,8 +40,8 @@ export const experiences: Experience[] = [
     id: 'idemia-nss-intern',
     company: 'Idemia-NSS',
     role: 'Software Engineering Intern',
-    startDate: 'Mar 2022',
-    endDate: 'Apr 2024',
+    startDate: 'May 2022',
+    endDate: 'Jun 2024',
     location: 'Morgantown, WV',
     type: 'Onsite · alongside my last two years at WVU, then hired full-time',
     achievements: [
