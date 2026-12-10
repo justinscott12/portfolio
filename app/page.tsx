@@ -272,7 +272,7 @@ export default function Home() {
               <p className="mt-4 text-lg leading-8 text-ink/70 dark:text-paper/70">
                 Building something and want an engineer who ships it end to end?
                 I'd like to hear about it. Based in St. Petersburg, FL, open to
-                remote work and to small teams around Tampa Bay.
+                remote work or a hybrid setup with a small Tampa Bay team.
               </p>
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
                 <a href="mailto:jscottwv@gmail.com" className="btn btn-primary">

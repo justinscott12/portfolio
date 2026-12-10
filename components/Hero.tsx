@@ -58,14 +58,14 @@ export default function Hero() {
           <p className="rise rise-3 mt-5 max-w-2xl text-base leading-7 text-ink/60 dark:text-paper/60">
             I didn&apos;t fall in love with the process of coding. I fell in love
             with making software. AI agents let me spend my time on what to
-            build and whether it works. At Idemia-NSS I use Claude Code and
-            Amazon Kiro every day; on my own time I ship products and build the
-            MCP tooling that makes agents faster.
+            build and whether it works. At Idemia-NSS I build with Amazon Kiro
+            every day; on my own time I ship products with Claude Code and build
+            the MCP tooling that makes agents faster.
           </p>
 
           <p className="rise rise-3 mt-4 flex items-center gap-1.5 text-sm font-medium text-ink/60 dark:text-paper/60">
             <PinIcon />
-            St. Petersburg, FL (Tampa Bay) · Remote or in person
+            St. Petersburg, FL (Tampa Bay) · Remote or hybrid
           </p>
 
           <div className="rise rise-4 mt-8 flex flex-wrap items-center gap-3">

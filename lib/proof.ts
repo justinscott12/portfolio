@@ -15,6 +15,6 @@ export interface ProofPoint {
 export const proofPoints: ProofPoint[] = [
   { value: '10,500+', label: 'downloads of my Minecraft mods' },
   { value: '7,000', label: 'users on my live election site around the 2026 midterms' },
-  { value: '~2x', label: "my team's expected sprint velocity at Idemia-NSS, building with Claude Code and Kiro" },
+  { value: '~2x', label: "my team's expected sprint velocity at Idemia-NSS, building with Amazon Kiro" },
   { value: '4+ yrs', label: 'shipping enterprise software at Idemia-NSS' },
 ];

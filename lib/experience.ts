@@ -19,7 +19,7 @@ export const experiences: Experience[] = [
     location: 'St. Petersburg, FL',
     type: 'Remote',
     achievements: [
-      "Deliver about twice my team's expected sprint velocity (15–20 story points per iteration against a baseline of about 8), building daily with Claude Code and Amazon Kiro. Recognized by our CTO, tech lead and senior engineers for how quickly I adopted AI-assisted development; every production change still goes through team review, testing and release",
+      "Deliver about twice my team's expected sprint velocity (15–20 story points per iteration against a baseline of about 8), building daily with Amazon Kiro. Recognized by our CTO, tech lead and senior engineers for how quickly I adopted AI-assisted development; every production change still goes through team review, testing and release",
       'Ship full-stack features in Angular, Spring Boot, and PostgreSQL for enterprise clients in highly regulated industries, where reliability, security, and auditability are non-negotiable',
       'Cut technical debt ~40% in three months by modernizing legacy Java services and tightening code standards',
       'Improved application performance ~30% through Spring Boot microservice design, PostgreSQL query tuning, and a reactive Angular frontend',
