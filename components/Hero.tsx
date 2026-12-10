@@ -36,7 +36,7 @@ export default function Hero() {
         <div className="max-w-3xl">
           <div className="rise flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-accent-strong dark:text-accent-soft">
             <span className="h-px w-6 bg-accent" aria-hidden="true" />
-            Open to forward deployed and AI engineer roles
+            Open to forward deployed roles · Remote or hybrid
           </div>
 
           <h1 className="rise rise-1 mt-5 font-display text-5xl font-bold tracking-tight text-ink dark:text-paper sm:text-6xl">
@@ -44,7 +44,7 @@ export default function Hero() {
           </h1>
 
           <p className="rise rise-1 mt-2 font-display text-xl font-semibold text-accent-strong dark:text-accent-soft sm:text-2xl">
-            Software engineer · Evals, agents, MCP
+            AI Engineer
           </p>
 
           <p className="rise rise-2 mt-5 text-xl leading-8 text-ink/80 dark:text-paper/80 sm:text-2xl sm:leading-9">
@@ -66,7 +66,7 @@ export default function Hero() {
 
           <p className="rise rise-3 mt-4 flex items-center gap-1.5 text-sm font-medium text-ink/60 dark:text-paper/60">
             <PinIcon />
-            St. Petersburg, FL · Remote or hybrid
+            St. Petersburg, FL (Tampa Bay)
           </p>
 
           <div className="rise rise-4 mt-8 flex flex-wrap items-center gap-3">

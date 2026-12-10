@@ -30,7 +30,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="mt-4 max-w-xs text-sm leading-6 text-ink/60 dark:text-paper/60">
-              Software engineer building LLM features and agents. Open to
+              AI engineer building LLM features and agents. Open to
               forward deployed and AI engineer roles, remote or hybrid from St.
               Petersburg, FL.
             </p>

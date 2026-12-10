@@ -21,7 +21,7 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   metadataBase: new URL("https://justin-scott.dev"),
   title: {
-    default: "Justin Scott — Software Engineer, LLM Features and Agents",
+    default: "Justin Scott — AI Engineer",
     template: "%s | Justin Scott",
   },
   description:
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://justin-scott.dev",
     siteName: "Justin Scott",
-    title: "Justin Scott — Software Engineer, LLM Features and Agents",
+    title: "Justin Scott — AI Engineer",
     description:
       "I ship LLM features and agents, and prove they work with evals before a customer relies on them. Open to forward deployed and AI engineer roles, remote or hybrid.",
     images: [
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Justin Scott — Software Engineer, LLM Features and Agents",
+    title: "Justin Scott — AI Engineer",
     description:
       "I ship LLM features and agents, and prove they work with evals before a customer relies on them. Open to forward deployed and AI engineer roles, remote or hybrid.",
     images: ["/og.png"],
