@@ -1,4 +1,5 @@
 import { proofPoints } from '@/lib/proof';
+import { CONTACT_MAILTO } from '@/lib/contact';
 
 function PinIcon() {
   return (
@@ -35,7 +36,7 @@ export default function Hero() {
         <div className="max-w-3xl">
           <div className="rise flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-accent-strong dark:text-accent-soft">
             <span className="h-px w-6 bg-accent" aria-hidden="true" />
-            AI-native engineering · Claude Code · Real users
+            Open to forward deployed and AI engineer roles
           </div>
 
           <h1 className="rise rise-1 mt-5 font-display text-5xl font-bold tracking-tight text-ink dark:text-paper sm:text-6xl">
@@ -43,37 +44,37 @@ export default function Hero() {
           </h1>
 
           <p className="rise rise-1 mt-2 font-display text-xl font-semibold text-accent-strong dark:text-accent-soft sm:text-2xl">
-            AI-Native Full-Stack Engineer
+            Software engineer · LLM features and agents
           </p>
 
           <p className="rise rise-2 mt-5 text-xl leading-8 text-ink/80 dark:text-paper/80 sm:text-2xl sm:leading-9">
-            I build and ship real software by directing AI coding agents — and
-            bring the{' '}
+            I take a loosely defined problem, build the software that solves it,
+            and{' '}
             <span className="font-medium text-ink dark:text-paper">
-              system design, UX judgment, and verification
+              measure how often it&apos;s right
             </span>{' '}
-            that turn generated code into products people actually use.
+            before anyone relies on it.
           </p>
 
           <p className="rise rise-3 mt-5 max-w-2xl text-base leading-7 text-ink/60 dark:text-paper/60">
-            I didn&apos;t fall in love with the process of coding. I fell in love
-            with making software. AI agents let me spend my time on what to
-            build and whether it works. At Idemia-NSS I build with Amazon Kiro
-            every day; on my own time I ship products with Claude Code and build
-            the MCP tooling that makes agents faster.
+            I fell in love with the ability to create software, not the process
+            of coding. AI agents let me spend my time on what to build and
+            whether it works. I&apos;ve spent 4+ years at Idemia-NSS, where I
+            build with Amazon Kiro; on my own projects I use Claude Code and
+            build the MCP servers my agents need.
           </p>
 
           <p className="rise rise-3 mt-4 flex items-center gap-1.5 text-sm font-medium text-ink/60 dark:text-paper/60">
             <PinIcon />
-            St. Petersburg, FL (Tampa Bay) · Remote or hybrid
+            St. Petersburg, FL · Remote or hybrid
           </p>
 
           <div className="rise rise-4 mt-8 flex flex-wrap items-center gap-3">
-            <a href="#work" className="btn btn-primary">
-              See my work
+            <a href={CONTACT_MAILTO} className="btn btn-primary">
+              Email me about a role
             </a>
-            <a href="#contact" className="btn btn-secondary">
-              Get in touch
+            <a href="/projects/leasetrace" className="btn btn-secondary">
+              Read the LeaseTrace case study
             </a>
           </div>
         </div>

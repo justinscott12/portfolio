@@ -1,7 +1,8 @@
 import Link from 'next/link';
 
 const navLinks = [
-  { href: '/#work', label: 'Work' },
+  { href: '/#work', label: 'Case study' },
+  { href: '/#agents', label: 'Agents' },
   { href: '/projects', label: 'Projects' },
   { href: '/#about', label: 'How I work' },
   { href: '/#experience', label: 'Experience' },
@@ -29,9 +30,9 @@ export default function Footer() {
               </span>
             </div>
             <p className="mt-4 max-w-xs text-sm leading-6 text-ink/60 dark:text-paper/60">
-              AI-native full-stack engineer — I direct Claude Code to ship real
-              products, with the system design and verification to back them.
-              St. Petersburg, FL.
+              Software engineer building LLM features and agents. Open to
+              forward deployed and AI engineer roles, remote or hybrid from St.
+              Petersburg, FL.
             </p>
           </div>
 

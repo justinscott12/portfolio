@@ -5,37 +5,48 @@ import ExperienceCard from '@/components/ExperienceCard';
 import EducationCard from '@/components/EducationCard';
 import SkillsSection from '@/components/SkillsSection';
 import SectionHeader from '@/components/SectionHeader';
-import { getHomepageFeatured } from '@/lib/featured';
+import Image from 'next/image';
+import Link from 'next/link';
+import FdeSummaryList from '@/components/FdeSummaryList';
+import { getAgentSystems, getHomepageProducts, getLeadCaseStudy } from '@/lib/featured';
+import { CONTACT_EMAIL, CONTACT_MAILTO } from '@/lib/contact';
 import { getAllExperiences } from '@/lib/experience';
 import { getAllEducation } from '@/lib/education';
 import { getAllSkills } from '@/lib/skills';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Justin Scott — AI-Native Full-Stack Engineer' },
+  title: { absolute: 'Justin Scott — Software Engineer, LLM Features and Agents' },
   description:
-    'AI-native full-stack engineer: I ship real products by directing AI coding agents like Claude Code, with the system design, UX judgment, and verification to make them production-grade. 10,500+ mod downloads, 7,000 users on a live election site, an open-source MCP server.',
+    'I build LLM features and agents and measure how often they are right. LeaseTrace: 97% precision and recall on held-out leases, 0 fabricated citations. 4+ years at Idemia-NSS. Open to forward deployed and AI engineer roles, remote or hybrid.',
+  alternates: { canonical: '/' },
   // OpenGraph/Twitter (incl. og.png + url) inherited from the root layout.
 };
 
-/** The four-step method in "How I work". Keep each claim backed by something on this site. */
+/**
+ * "How I work with AI agents": concrete practice, each step backed by something on this site.
+ * Keep it about practice, not a list of tools.
+ */
 const WORK_STEPS = [
   {
-    title: 'Frame the problem',
-    body: 'Specs with hard boundaries and a definition of done before any code: what is in scope, what must not change, and how we will know it works.',
+    title: 'Spec before code',
+    body: "Every task starts as a short written spec: what's in scope, what must not change, and the check that says it's done. The agent works from that, not from a long chat.",
   },
   {
-    title: 'Design the system',
-    body: "The calls an agent shouldn't make alone: data model, failure modes, rate limits, caching, and what happens under real traffic.",
+    title: 'Evals for anything a model decides',
+    body: 'If an LLM makes a call, it gets a labeled test set before it gets a feature. LeaseTrace and Prospector both have held-out evals, and I publish the failures with the score.',
   },
   {
-    title: 'Direct the agents',
-    body: "Claude Code with custom skills, MCP servers, and parallel subagents — and when the tooling I need doesn't exist, I build and publish it.",
+    title: 'Small commits and tests',
+    body: 'Tests run on every change and each commit does one thing, so a bad edit from an agent costs one revert, not an afternoon.',
   },
   {
-    title: 'Verify like a skeptic',
-    body: 'Real browsers at phone and desktop widths, both themes, production-like conditions. Small, revertable commits. Done means proven.',
+    title: 'A person checks what matters',
+    body: "I read the diff and check the result in a browser at phone and desktop widths. Risky steps stay with code or with me: LeaseTrace's model can't cite law, and Prospector can't send anything.",
   },
 ];
+
+/** Homepage shows up to this many bullets per role (room for new Idemia achievements). */
+const EXPERIENCE_BULLET_LIMIT = 6;
 
 function ArrowRight() {
   return (
@@ -73,7 +84,9 @@ function MailIcon() {
 }
 
 export default function Home() {
-  const featured = getHomepageFeatured();
+  const lead = getLeadCaseStudy();
+  const agents = getAgentSystems();
+  const products = getHomepageProducts();
   const experiences = getAllExperiences();
   const education = getAllEducation();
   const skills = getAllSkills();
@@ -82,7 +95,7 @@ export default function Home() {
     <>
       <Hero />
 
-      {/* Featured Work */}
+      {/* Lead case study */}
       <section
         id="work"
         className="scroll-mt-16 border-b border-line-light dark:border-line"
@@ -90,13 +103,92 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8">
           <div data-reveal>
             <SectionHeader
-              eyebrow="Featured work"
-              title="What I've shipped"
-              subtitle="Live products with real users and an AI system with measured accuracy, each one designed, built, and shipped end to end."
+              eyebrow="Case study"
+              title={`${lead.title}: an AI lease checker you can measure`}
+              subtitle="Checks a Florida lease against the landlord-tenant statute, clause by clause."
+            />
+          </div>
+          <div
+            data-reveal
+            data-reveal-delay="1"
+            className="mt-10 grid grid-cols-1 gap-8 rounded-2xl border border-line-light bg-paper-2 p-5 dark:border-line dark:bg-surface sm:p-8 lg:grid-cols-[1.1fr_1fr]"
+          >
+            <div>
+              {lead.fde && <FdeSummaryList summary={lead.fde} />}
+              <div className="mt-8 flex flex-wrap items-center gap-3">
+                <Link href="/projects/leasetrace" className="btn btn-primary">
+                  Read the case study <ArrowRight />
+                </Link>
+                {lead.link && (
+                  <a
+                    href={lead.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-secondary"
+                  >
+                    {lead.linkLabel ?? 'Visit site'}
+                  </a>
+                )}
+              </div>
+            </div>
+            {lead.image && (
+              <div className="overflow-hidden rounded-xl border border-line-light dark:border-line lg:self-start">
+                <Image
+                  src={lead.image}
+                  alt={lead.imageAlt ?? lead.title}
+                  width={1200}
+                  height={675}
+                  sizes="(max-width: 1024px) 100vw, 45vw"
+                  className="h-auto w-full"
+                />
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
+
+      {/* Agent systems */}
+      <section
+        id="agents"
+        className="scroll-mt-16 border-b border-line-light bg-ink/[0.02] dark:border-line dark:bg-paper/[0.02]"
+      >
+        <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8">
+          <div data-reveal>
+            <SectionHeader
+              eyebrow="Agent systems"
+              title="Agents I've built and the tools they use"
+              subtitle="A release pipeline that keeps my mods current, the MCP server it publishes through, and a lead-finding agent that has to ask me before anything goes out."
+            />
+          </div>
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {agents.map((project, i) => (
+              <div
+                key={project.id}
+                data-reveal
+                data-reveal-delay={String(Math.min(i + 1, 3))}
+                className="h-full"
+              >
+                <ProjectCard project={project} />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Products */}
+      <section
+        id="products"
+        className="scroll-mt-16 border-b border-line-light dark:border-line"
+      >
+        <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8">
+          <div data-reveal>
+            <SectionHeader
+              eyebrow="Products"
+              title="Shipped and used"
             />
           </div>
           <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
-            {featured.map((project, i) => (
+            {products.map((project, i) => (
               <div
                 key={project.id}
                 data-reveal
@@ -127,8 +219,8 @@ export default function Home() {
           <div data-reveal>
             <SectionHeader
               eyebrow="How I work"
-              title="AI does the typing. I do the engineering."
-              subtitle="Anyone can prompt a model. The leverage is knowing what to ask for, catching what it gets wrong, and getting the result in front of real users. That's the job I do with Claude Code every day."
+              title="How I work with AI agents"
+              subtitle="Amazon Kiro at work, Claude Code on my own projects. The practice is the same with both."
             />
           </div>
 
@@ -165,8 +257,8 @@ export default function Home() {
             </figcaption>
             <p className="mt-3 max-w-4xl text-lg leading-8 text-ink/80 dark:text-paper/80">
               Three weeks before election night I took the site from audit to
-              production in one session: 80 baseline screenshots across phone,
-              desktop, light, and dark; a server pinned to UTC that exposed a
+              production in one session: baseline screenshots across phone,
+              desktop, light and dark; a server pinned to UTC that exposed a
               hydration bug hitting every US visitor; a stale election-night
               header and an independent candidate drawn as a Republican, both
               caught before launch. It shipped as{' '}
@@ -189,7 +281,7 @@ export default function Home() {
             <SectionHeader
               eyebrow="Experience"
               title="Where I've worked"
-              subtitle="Enterprise delivery in regulated industries, plus the infrastructure work that keeps teams fast."
+              subtitle="Enterprise software in regulated industries, plus CI/CD and infrastructure work."
             />
           </div>
           <ol data-reveal data-reveal-delay="1" className="mt-10 max-w-3xl">
@@ -197,7 +289,7 @@ export default function Home() {
               <ExperienceCard
                 key={experience.id}
                 experience={experience}
-                limit={4}
+                limit={EXPERIENCE_BULLET_LIMIT}
               />
             ))}
           </ol>
@@ -214,7 +306,6 @@ export default function Home() {
             <SectionHeader
               eyebrow="Skills"
               title="What I build with"
-              subtitle="AI-native workflow on top of a real full-stack foundation — the second is what makes the first trustworthy."
             />
           </div>
           <div
@@ -267,16 +358,16 @@ export default function Home() {
                 Contact
               </div>
               <h2 className="mt-4 font-display text-4xl font-bold tracking-tight text-ink dark:text-paper sm:text-5xl">
-                {"Let's talk"}
+                Hiring an FDE or AI engineer?
               </h2>
               <p className="mt-4 text-lg leading-8 text-ink/70 dark:text-paper/70">
-                Building something and want an engineer who ships it end to end?
-                I'd like to hear about it. Based in St. Petersburg, FL, open to
-                remote work or a hybrid setup with a small Tampa Bay team.
+                I&apos;m looking for a forward deployed engineer or AI engineer
+                role, ideally at a startup building agents or LLM features.
+                Remote, or hybrid from St. Petersburg, FL.
               </p>
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-                <a href="mailto:jscottwv@gmail.com" className="btn btn-primary">
-                  <MailIcon /> Email me
+                <a href={CONTACT_MAILTO} className="btn btn-primary">
+                  <MailIcon /> Email me about a role
                 </a>
                 <a
                   href="https://www.linkedin.com/in/justin-scott12"
@@ -288,8 +379,8 @@ export default function Home() {
                 </a>
               </div>
               <p className="mt-6 text-sm text-ink/60 dark:text-paper/60">
-                <a href="mailto:jscottwv@gmail.com" className="link-accent">
-                  jscottwv@gmail.com
+                <a href={CONTACT_MAILTO} className="link-accent">
+                  {CONTACT_EMAIL}
                 </a>{' '}
                 ·{' '}
                 <a
