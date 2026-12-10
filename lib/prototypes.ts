@@ -24,8 +24,8 @@ export interface Prototype {
 /*
  * Prospector figures from workspace/prospector docs/PROGRESS.md (Nov 2, 2026): 39 tests; full 20-site
  * fixture draft eval: 18 drafts, 0 citing a defect that wasn't planted (the independent auditor
- * flagged 1 true claim, so the reported fabrication rate there is 6%). Not published: no link until
- * Justin approves publishing the repo and replay site.
+ * flagged 1 true claim, so the reported fabrication rate there is 6%). Public since Dec 10, 2026:
+ * github.com/justinscott12/prospector, replay at justinscott12.github.io/prospector.
  */
 export const prototypes: Prototype[] = [
   {
@@ -42,9 +42,12 @@ export const prototypes: Prototype[] = [
       checked:
         'A fixture web of 20 invented businesses with planted defects. Code checks every citation and a second model checks each claim against its finding.',
       result:
-        'Every check at 100% precision and recall on the fixture web; 18 drafts, none citing a defect that was not there. Not public yet.',
+        'Every check at 100% precision and recall on the fixture web; 18 drafts, none citing a defect that was not there.',
     },
     techStack: ['LangGraph', 'Python', 'Claude', 'Playwright', 'SQLite checkpoints', 'Evals'],
+    link: 'https://justinscott12.github.io/prospector/',
+    linkLabel: 'Watch a recorded run',
+    githubLink: 'https://github.com/justinscott12/prospector',
     kicker: 'LangGraph agent',
     featured: true,
   },
