@@ -27,19 +27,14 @@ export const experiences: Experience[] = [
        * Style: 'Bold label: scope and result' (ExperienceCard bolds the text before the first colon).
        * The homepage shows every bullet, in this order.
        */
+      "Shipped with AI agents daily: Build with Amazon Kiro at about twice my team's expected sprint output, and built a Kiro hook that reviews the team's merge requests. Every change still goes through team review, testing and release, and engineering leadership has pointed to how quickly I adopted AI-assisted development",
       'Led a legacy data migration end to end: Owned the move of over a million legacy records into a new platform, from ingest and bad-data cleanup to fixing the tooling and process problems along the way, reaching near-full completion in four months',
-      'Closed a source-data gap: Caught incomplete source data during validation and drove a full re-export that substantially expanded the historical data available to migrate',
       'Scaled ingestion about 6x: Redesigned the ingestion path to raise migration throughput about 6x, and cut a key database check from over an hour to seconds',
-      "Partnered across teams and with program management: Brought scope and policy questions to the people who owned them, with the data they needed to decide, and helped another team diagnose a recurring workflow failure, handing over the root cause and the fix",
-      "Delivered with AI-assisted development: Deliver about twice my team's expected sprint output building daily with Amazon Kiro, and built a Kiro hook that reviews the team's merge requests. Every change still goes through team review, testing and release",
+      'Closed a source-data gap: Caught incomplete source data during validation and drove a full re-export that substantially expanded the historical data available to migrate',
+      'Ran production changes safely: Put every production change behind dry runs, reconciled counts, test cases first and backups; added automatic safeguards that pause the migration to protect live systems; and wrote the runbooks and handoff that let a teammate keep it running while I was out',
+      'Partnered across teams and with program management: Brought scope and policy questions to the people who owned them, with the data they needed to decide, and helped another team diagnose a recurring workflow failure, handing over the root cause and the fix',
+      'Built records-platform features: Advanced search (PostgreSQL views, range and wildcard queries), new request workflows with retry handling, administrator tools with audit trails, and single sign-on integration',
       'Built hardware-integrated services: Designed event-driven microservices that drive physical devices, from the hardware investigation through end-to-end testing before a customer deployment',
-      "Ran production changes safely: Put every production change behind dry runs, reconciled counts, test cases first and backups; added automatic safeguards that pause the migration to protect live systems; and wrote the runbooks and handoff that let a teammate keep it running while I was out",
-      'Delivered across three programs: Closed 200+ tickets since 2023 across three production identity and records systems',
-      "Built records-platform features: Advanced search (PostgreSQL views, range and wildcard queries), new request workflows with retry handling, administrator tools with audit trails, and single sign-on integration",
-      'Delivered requirement changes: Reworked the core data model for a requirements change and verified compatibility across platform versions',
-      'Led production investigations: Traced production issues across performance, correctness and workflow reliability to their root causes',
-      'Documented for stakeholders: Wrote data-validation rules for multiple message types, plus technical design docs and diagrams for new features',
-      'Recognized for AI adoption: Engineering leadership and senior engineers have pointed to how quickly I adopted AI-assisted development',
     ],
   },
   {
@@ -51,13 +46,12 @@ export const experiences: Experience[] = [
     location: 'Morgantown, WV',
     type: 'Onsite',
     achievements: [
-      'Interned for two years alongside school: Worked through my last two years at West Virginia University, which turned into a full-time role',
       'Rebuilt the CI/CD pipeline: Rebuilt the Jenkins pipeline as modular, reusable stages, cutting build, test and deploy time by about 70% and making new pipelines quicker to set up',
       'Integrated peripheral hardware: Brought physical devices into the platform, and built the REST APIs and persistence layer to manage them',
-      'Built UI access controls: Added feature flags, role-based page access and responsive-design fixes to the Angular UI',
-      'Supported deployment and operations: Updated installer scripts, configured Docker containers and built a logging-level configuration service',
+      'Hardened the UI and dependencies: Added feature flags, role-based page access, and responsive-design and accessibility fixes to the Angular UI; cleaned up dependency risk and improved how credentials are handled',
       'Modernized the mobile apps: Updated cross-platform mobile apps to current Android and iOS SDKs, including a vendor capture SDK, and set up local builds for both platforms',
-      'Strengthened security and accessibility: Cleaned up dependency risk, improved how credentials are handled, and shipped accessibility fixes in the Angular UI',
+      'Supported deployment and operations: Updated installer scripts, configured Docker containers and built a logging-level configuration service',
+      'Interned for two years alongside school: Worked through my last two years at West Virginia University, which turned into a full-time role',
     ],
   },
   {
