@@ -1,3 +1,5 @@
+import type { FdeSummary } from './projects';
+
 export interface Prototype {
   id: string;
   title: string;
@@ -14,16 +16,44 @@ export interface Prototype {
   kicker?: string;
   /** One-line proof point shown under the title. Keep it verifiable. */
   proof?: string;
+  /** Optional problem / built / checked / result summary (see Project.fde). */
+  fde?: FdeSummary;
   featured: boolean;
 }
 
+/*
+ * Prospector figures from workspace/prospector docs/PROGRESS.md (Nov 2, 2026): 39 tests; full 20-site
+ * fixture draft eval: 18 drafts, 0 citing a defect that wasn't planted (the independent auditor
+ * flagged 1 true claim, so the reported fabrication rate there is 6%). Not published: no link until
+ * Justin approves publishing the repo and replay site.
+ */
 export const prototypes: Prototype[] = [
+  {
+    id: 'prospector',
+    title: 'Prospector',
+    proof: '39 tests · 18 eval drafts, none citing a defect that was not there',
+    description:
+      'A LangGraph agent that finds local businesses with weak websites, audits each site in a headless browser, ranks the leads and drafts outreach. It stops for my approval on the shortlist and on every draft, and it has no send tool.',
+    fde: {
+      problem:
+        'Finding small businesses that need a better website meant hours of opening sites on a phone and taking notes.',
+      built:
+        'A LangGraph agent: one audit subgraph per site in parallel, a ranking step, and drafts where every claim must cite an audit finding. Two human approval steps, no send tool.',
+      checked:
+        'A fixture web of 20 invented businesses with planted defects. Code checks every citation and a second model checks each claim against its finding.',
+      result:
+        'Every check at 100% precision and recall on the fixture web; 18 drafts, none citing a defect that was not there. Not public yet.',
+    },
+    techStack: ['LangGraph', 'Python', 'Claude', 'Playwright', 'SQLite checkpoints', 'Evals'],
+    kicker: 'LangGraph agent',
+    featured: true,
+  },
   {
     id: 'tee-alert',
     title: 'Tee Alert',
-    proof: 'In daily use for my own tee times',
+    proof: 'Runs on my own phone',
     description:
-      "Watches my St. Pete municipal golf course's public tee sheet and pings my phone the moment a cancellation opens a time I want. An Expo app sets the window; a GitHub Actions poller checks every minute with backoff on errors and pushes alerts through ntfy, so it works with the phone locked.",
+      "Watches my St. Pete municipal golf course's public foreUP tee sheet and pings my phone the moment a cancellation opens a time I want. An Expo app sets the window; a GitHub Actions poller checks every minute with backoff on errors and pushes alerts through ntfy, so it works with the phone locked.",
     techStack: ['TypeScript', 'Expo', 'React Native', 'GitHub Actions', 'ntfy', 'Polling + backoff'],
     githubLink: 'https://github.com/justinscott12/tee-alert',
     kicker: 'Personal tool',
@@ -75,36 +105,36 @@ export const prototypes: Prototype[] = [
   {
     id: 'golfcaddie',
     title: 'AI Golf Caddie',
-    description: 'Mobile-first Progressive Web App that provides personalized golf strategy recommendations using AI. Generates pre-round hole-by-hole strategies for all 18 holes (teebox, fairway, chip) and adapts them in real-time during play based on photos, distances, weather, and lie conditions. Features LangGraph agent orchestration, vision AI for course photo analysis, handicap-adjusted strategies, and real-time strategy updates.',
+    description: 'Phone web app that plans each hole before a round (tee shot, approach, chip) and updates the plan during play from photos, distances, weather and lie. A LangGraph agent runs the steps; a vision model reads the course photos.',
     techStack: ['Next.js 15', 'React 19', 'FastAPI', 'LangGraph', 'LangChain', 'PostgreSQL', 'pgvector', 'TypeScript', 'Tailwind CSS 4'],
     githubLink: 'https://github.com/justinscott12/ai-golf-caddie',
     featured: true,
   },
   {
     id: 'credfinder',
-    title: 'CredFinder - Security Agent',
-    description: 'AI-powered security agent that detects hardcoded credentials in code repositories. Automatically stores credentials as environment variables and fixes code references.',
+    title: 'CredFinder',
+    description: 'Agent that finds hardcoded credentials in a repository, moves them into environment variables and rewrites the code that used them.',
     techStack: ['Python', 'LangChain', 'LangGraph', 'OpenAI API', 'GitPython', 'YAML', 'CLI'],
     featured: true,
   },
   {
     id: 'pdftoolkit',
     title: 'PDF Toolkit',
-    description: 'Free, privacy-focused PDF toolkit web application with 10+ tools including merge, split, compress, rotate, extract pages, watermark, and convert operations. All PDF processing happens client-side in the browser for complete privacy - files never leave the user\'s device. Built with Next.js 16 and designed for search and phones.',
+    description: 'Free PDF tools (merge, split, compress, rotate, extract pages, watermark, convert) that run entirely in the browser, so files never leave the device.',
     techStack: ['Next.js 16', 'TypeScript', 'React 19', 'pdf-lib', 'pdfjs-dist', 'jspdf', 'Tailwind CSS', 'shadcn/ui'],
     featured: true,
   },
   {
     id: 'walrus',
-    title: 'Walrus - Crypto Whale Tracker',
-    description: 'Full-stack blockchain wallet tracking and analytics platform. Tracks wallet addresses across multiple chains (BTC, ETH, SOL, BSC, Polygon), monitors transactions, and sends multi-channel alerts (Telegram, Discord, Email, SMS, Push). Features ML insights, API access, and Stripe payment integration.',
+    title: 'Walrus',
+    description: 'Tracks wallet addresses on BTC, ETH, SOL, BSC and Polygon and sends alerts on new transactions through Telegram, Discord, email, SMS or push. Spring Boot API, Next.js web app, Expo mobile app.',
     techStack: ['Java', 'Spring Boot', 'PostgreSQL', 'Next.js', 'React Native', 'Expo', 'TypeScript', 'Stripe', 'WebSocket', 'JWT'],
     featured: true,
   },
   {
     id: 'movefinder',
-    title: 'MoveFinder - Relocation Assistant',
-    description: 'AI-powered relocation assistant. Chat to describe where you want to move (climate, cost, coast, mountains, etc.); the app extracts criteria, ranks US cities from a static dataset, and shows candidates on a map. Pick a city, then describe neighborhood preferences (walkable, safe, family-friendly, transit)—get ranked neighborhoods for that city, displayed on the same map.',
+    title: 'MoveFinder',
+    description: 'Describe where you want to live in plain words; the model pulls out the criteria, code ranks US cities from a fixed dataset, and the results show on a map. Then the same for neighborhoods in the city you pick.',
     techStack: ['Next.js 16', 'React 19', 'TypeScript', 'Tailwind', 'OpenAI', 'Mapbox GL JS', 'REST API'],
     featured: true,
   },

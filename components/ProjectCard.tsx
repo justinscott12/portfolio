@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { Project } from '@/lib/projects';
+import FdeSummaryList from '@/components/FdeSummaryList';
 
 interface ProjectCardProps {
   project: Project;
@@ -81,9 +82,13 @@ export default function ProjectCard({ project, priority = false }: ProjectCardPr
             {project.proof}
           </p>
         )}
-        <p className="mt-2 text-sm leading-relaxed text-ink/70 dark:text-paper/70">
-          {project.description}
-        </p>
+        {project.fde ? (
+          <FdeSummaryList summary={project.fde} compact />
+        ) : (
+          <p className="mt-2 text-sm leading-relaxed text-ink/70 dark:text-paper/70">
+            {project.description}
+          </p>
+        )}
 
         <div className="mt-4 flex flex-wrap gap-1.5">
           {tags.map((tech) => (
@@ -94,24 +99,25 @@ export default function ProjectCard({ project, priority = false }: ProjectCardPr
         </div>
 
         {(project.link || project.githubLink || project.caseStudy) && (
-          <div className="mt-auto flex items-center gap-4 border-t border-line-light pt-4 dark:border-line">
+          <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-line-light pt-4 dark:border-line">
+            {project.caseStudy && (
+              <Link href={project.caseStudy} className="link-accent inline-flex items-center gap-1 text-sm">
+                Read the case study
+              </Link>
+            )}
             {project.link && (
               <a
                 href={project.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="link-accent inline-flex items-center gap-1 text-sm"
+                className={`inline-flex items-center gap-1 text-sm ${
+                  project.caseStudy
+                    ? 'font-medium text-ink/70 transition-colors hover:text-ink dark:text-paper/70 dark:hover:text-paper'
+                    : 'link-accent'
+                }`}
               >
                 {project.linkLabel ?? 'Visit site'} <ArrowUpRight />
               </a>
-            )}
-            {project.caseStudy && (
-              <Link
-                href={project.caseStudy}
-                className="inline-flex items-center gap-1 text-sm font-medium text-ink/70 transition-colors hover:text-ink dark:text-paper/70 dark:hover:text-paper"
-              >
-                Case study
-              </Link>
             )}
             {project.githubLink && (
               <a

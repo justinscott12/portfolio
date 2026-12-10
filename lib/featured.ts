@@ -2,20 +2,33 @@ import { projects, type Project } from './projects';
 import { prototypes } from './prototypes';
 
 /**
- * Curated homepage "Featured Work" lineup, in display order.
- * Spans projects + prototypes; edit this list to change what headlines the site.
- * (Project and Prototype are structurally identical, so both render via ProjectCard.)
+ * Curated homepage lineups, in display order. Spans projects + prototypes
+ * (structurally identical, so both render via ProjectCard). LeaseTrace is shown
+ * separately as the lead case study.
  */
-const HOMEPAGE_FEATURED_IDS = [
-  'leasetrace',
-  'us-election-tracker',
-  'storm-replay',
-  'minecraft-mods',
-];
+const LEAD_CASE_STUDY_ID = 'leasetrace';
 
-export function getHomepageFeatured(): Project[] {
+/** Agents and the tooling that lets agents do real work. */
+const AGENT_SYSTEM_IDS = ['minecraft-mods', 'modrinth-mcp', 'prospector'];
+
+/** Shipped products with real users or a measured result. */
+const PRODUCT_IDS = ['us-election-tracker', 'storm-replay'];
+
+function pick(ids: string[]): Project[] {
   const all: Project[] = [...projects, ...prototypes];
-  return HOMEPAGE_FEATURED_IDS.map((id) =>
-    all.find((item) => item.id === id),
-  ).filter((item): item is Project => Boolean(item));
+  return ids
+    .map((id) => all.find((item) => item.id === id))
+    .filter((item): item is Project => Boolean(item));
+}
+
+export function getLeadCaseStudy(): Project {
+  return pick([LEAD_CASE_STUDY_ID])[0];
+}
+
+export function getAgentSystems(): Project[] {
+  return pick(AGENT_SYSTEM_IDS);
+}
+
+export function getHomepageProducts(): Project[] {
+  return pick(PRODUCT_IDS);
 }

@@ -16,15 +16,30 @@ export interface Project {
   kicker?: string;
   /** One-line proof point (users, downloads, tests…) shown under the title. Keep it verifiable. */
   proof?: string;
+  /**
+   * Optional case-study summary in the shape a hiring team reads fastest:
+   * the problem, what I built, how I checked it works, and the result.
+   * When present, cards show this instead of `description`.
+   */
+  fde?: FdeSummary;
   featured: boolean;
+}
+
+export interface FdeSummary {
+  problem: string;
+  built: string;
+  checked: string;
+  result: string;
 }
 
 /*
  * Election-site users from Google Analytics: 7K active users in the 30 days ~Oct 19 – Nov 18, 2026
  * (1m 30s average engagement). Other proof figures: mod downloads from
  * Modrinth (Dec 8, 2026: 10,517 across 4 projects; Advancement Tracker 6,049);
- * MCP server listed on npm (0.1.2) and the official MCP Registry.
- * LeaseTrace figures from its evals page (Nov 2, 2026): held-out leases, Opus 5.5 medium, 39 runs.
+ * MCP server listed on npm and the official MCP Registry, 300+ npm downloads a month (Dec 2026).
+ * LeaseTrace figures from its README/evals page (Nov 2, 2026): 13 held-out leases x3 = 39 runs, Opus 5.5 medium;
+ *   first set (9) 100%, hard set (4) 92.9%, all 97.0% precision and recall.
+ * Election load test (p95 1.6 s -> 102 ms) and refresh cadence from the election-tracker repo notes.
  * Avery Light FX from Google Analytics (Nov 2, 2026): 1.7K active users in calendar 2025, traffic concentrated Oct–Dec.
  */
 export const projects: Project[] = [
@@ -33,7 +48,17 @@ export const projects: Project[] = [
     title: 'LeaseTrace',
     proof: '97% precision and recall on held-out leases, 0 fabricated citations',
     description:
-      'Checks a Florida residential lease against the landlord-tenant statute, clause by clause. Claude extracts facts with a quote for each; rules I wrote from the statute decide what is illegal, so every finding links to the lease text and the exact subsection. Measured on 30 labeled leases, with recorded audits that replay for free.',
+      'Checks a Florida residential lease against the landlord-tenant statute, clause by clause. Claude extracts facts with a quote for each; rules I wrote from the statute decide what is illegal, so every finding links to the lease text and the exact subsection. Measured on 13 held-out leases, with recorded audits that replay for free.',
+    fde: {
+      problem:
+        'A model asked to review a lease will cite law confidently, and nothing tells you when it is wrong. My first version did exactly that.',
+      built:
+        'Claude extracts 21 facts, each with a quote from the lease. 18 rules I wrote from the statute decide what is a violation, and the model cannot cite anything.',
+      checked:
+        'Labeled leases split into tuning and held-out sets, each run three times. When the easy set hit 100%, I wrote a harder one.',
+      result:
+        '97% precision and recall on 13 held-out leases (92.9% on the hard set), 0 fabricated citations, about $0.07 an audit.',
+    },
     techStack: ['Claude API', 'Structured outputs', 'TypeScript', 'Evals', 'React', 'GitHub Pages'],
     link: 'https://justinscott12.github.io/leasetrace/',
     linkLabel: 'Watch an audit',
@@ -49,6 +74,15 @@ export const projects: Project[] = [
     proof: 'Finds the Moore EF5 within 2 km of its surveyed touchdown',
     description:
       'Replays real NEXRAD Doppler radar of five famous tornadoes in the browser, with no backend. My own Archive II and bzip2 decoder runs in Web Workers, WebGL draws the radar, and an in-browser detector marks rotation over NWS warnings and damage paths.',
+    fde: {
+      problem:
+        'NEXRAD radar archives are raw binary files. Watching a historic tornado on radar usually means desktop software.',
+      built:
+        'My own Archive II and bzip2 decoder in Web Workers, WebGL rendering, and a rotation detector, all in the browser with no backend.',
+      checked:
+        'Detections drawn over the NWS warnings and the surveyed damage paths for five tornadoes.',
+      result: 'The detector places the Moore EF5 within 2 km of its surveyed touchdown.',
+    },
     techStack: ['TypeScript', 'WebGL', 'Web Workers', 'MapLibre GL', 'Binary format decoding', 'GitHub Pages'],
     link: 'https://justinscott12.github.io/storm-replay/',
     linkLabel: 'Open the replay',
@@ -63,6 +97,15 @@ export const projects: Project[] = [
     proof: '7,000 users in the month of the midterms, 1m 30s average engagement',
     description:
       'Ran live results for the 2026 midterms: 16 Senate, 15 governor and 21 House races refreshed about every 20 seconds from the NPR feed, behind a CDN cache that kept server load flat through the election-night spike. Races are called from the feed, from prediction markets at 99.5%, or by hand. Plus electoral maps for every presidential election since 1928, a demographics map, 51 state hubs, and two quizzes.',
+    fde: {
+      problem:
+        'Election-night traffic arrives all at once, and results have to be current and right while it does.',
+      built:
+        'Results from the NPR feed about every 20 seconds behind a CDN cache. Races are called from the feed, from prediction markets at 99.5%, or by hand.',
+      checked:
+        'Load tests before launch took p95 from 1.6 s to 102 ms, plus a phone and desktop screenshot audit in light and dark.',
+      result: '7,000 users in the month around election day, 1m 30s average engagement.',
+    },
     techStack: ['Next.js', 'TypeScript', 'Interactive SVG maps', 'Prediction-market odds', 'Census & BLS data', 'Netlify'],
     // link: 'https://us-election-tracker.com', — restore once the site is back up (Netlify credits reset Dec 21)
     image: '/projects/us-election-tracker.webp',
@@ -71,28 +114,43 @@ export const projects: Project[] = [
   },
   {
     id: 'minecraft-mods',
-    title: 'Minecraft Fabric Mods',
-    proof: '10,500+ downloads, kept current with every Minecraft release',
+    title: 'Mod release pipeline',
+    proof: '10,500+ downloads, kept current with each Minecraft release',
     description:
-      'Four quality-of-life Fabric mods, kept current with each Minecraft release through a Claude Code pipeline I built: a custom skill, an MCP decompiler to diff versions, and my own publishing MCP server.',
-    techStack: ['Java', 'Fabric', 'Mixins', 'Gradle', 'Claude Code', 'MCP'],
+      'Four quality-of-life Fabric mods, kept current with each Minecraft release through a Claude Code pipeline I built: a custom skill, an MCP decompiler server to diff versions, and my own MCP server to publish.',
+    fde: {
+      problem:
+        'Every Minecraft release can break a mod, and I maintain four of them on my own time.',
+      built:
+        'A Claude Code skill that drives a decompiler MCP server to diff the two versions and check each mixin against the real bytecode, then my own MCP server publishes to Modrinth.',
+      checked: 'Mixins validated against the new bytecode, then I playtest before anything is published.',
+      result: '10,500+ downloads across four mods, each kept current with new releases.',
+    },
+    techStack: ['Claude Code skill', 'MCP', 'Java', 'Fabric', 'Mixins', 'Gradle'],
     link: 'https://modrinth.com/mod/advancement-tracker',
     linkLabel: 'View on Modrinth',
-    kicker: 'Fabric · Modrinth',
+    kicker: 'Claude Code · MCP · Fabric',
     featured: true,
   },
   {
     id: 'modrinth-mcp',
     title: 'Modrinth MCP Server',
-    proof: 'Open source · npm + MCP Registry',
+    proof: 'In the official MCP Registry · 300+ npm downloads a month',
     description:
-      'MCP server that lets Claude and other AI assistants search Modrinth and publish mod releases. Listed in the official MCP Registry and installable as a Claude Code plugin — I ship my own mod updates with it.',
+      'MCP server that lets Claude and other AI assistants search Modrinth and publish mod releases. Listed in the official MCP Registry and installable as a Claude Code plugin. I ship my own mod updates with it.',
+    fde: {
+      problem: 'AI assistants had no way to publish a mod release to Modrinth.',
+      built:
+        'An open-source MCP server for searching Modrinth and creating projects and versions, also packaged as a Claude Code plugin.',
+      checked: 'I publish my own mod releases through it.',
+      result: 'Listed in the official MCP Registry, 300+ npm downloads a month.',
+    },
     techStack: ['MCP', 'TypeScript', 'Node.js', 'Claude Code plugin', 'npm'],
     link: 'https://www.npmjs.com/package/@justinscott12/modrinth-mcp',
     linkLabel: 'View on npm',
     githubLink: 'https://github.com/justinscott12/modrinth-mcp',
     kicker: 'Model Context Protocol',
-    featured: false,
+    featured: true,
   },
   {
     id: 'averylightfx',
@@ -110,7 +168,7 @@ export const projects: Project[] = [
     id: 'dungeonhelper',
     title: 'DungeonHelper',
     description:
-      'RAG assistant for Destiny 2 dungeon mechanics — OpenAI embeddings + Pinecone retrieval with streaming Claude answers, plus Zod validation, rate limiting, and response caching.',
+      'RAG assistant for Destiny 2 dungeon mechanics: OpenAI embeddings and Pinecone retrieval, streaming Claude answers, Zod validation, rate limiting and response caching.',
     techStack: ['RAG', 'OpenAI', 'Pinecone', 'Claude', 'Next.js', 'TypeScript'],
     kicker: 'RAG assistant',
     featured: false,

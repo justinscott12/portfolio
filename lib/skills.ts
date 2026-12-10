@@ -4,21 +4,20 @@ export interface SkillCategory {
 }
 
 /**
- * Grouped for a fast recruiter scan — the AI-native workflow first, then the engineering
- * foundation that makes it trustworthy. Only list what's backed by work on this site.
+ * Grouped for a fast scan: LLM and agent work first, then the full-stack foundation.
+ * Only list what's backed by work on this site.
  */
 export const skills: SkillCategory[] = [
   {
-    category: 'AI-native engineering',
+    category: 'LLM systems & agents',
     skills: [
-      'Claude Code (skills, subagents, hooks)',
+      'Evals (held-out sets, precision & recall)',
+      'Claude API (structured outputs, prompt caching)',
+      'LangGraph (fan-out, interrupts, checkpoints)',
       'MCP server development',
-      'Prompt & context engineering',
-      'Agentic workflows (LangGraph)',
-      'RAG',
-      'Anthropic & OpenAI APIs',
+      'Claude Code (skills, subagents, hooks)',
       'Amazon Kiro (spec-driven)',
-      'Cursor',
+      'RAG',
     ],
   },
   {
@@ -29,7 +28,6 @@ export const skills: SkillCategory[] = [
       'API design',
       'UX & accessibility (WCAG)',
       'Performance & Core Web Vitals',
-      'Technical SEO',
     ],
   },
   {

@@ -11,10 +11,12 @@ export interface ProofPoint {
  *   54K events, 1m 30s average engagement (peak ~2.6K on Nov 4). One date range, so no summing.
  * - velocity: 15–20 story points per iteration vs. a team baseline of about 8 (Justin's own figure, Dec 2026)
  * - enterprise: Idemia-NSS since Mar 2022 (intern → software engineer)
+ * - LeaseTrace: 97.0% precision and recall on 13 held-out leases x3 runs, 0 fabricated citations
+ *   (leasetrace README / evals page, Nov 2, 2026)
  */
 export const proofPoints: ProofPoint[] = [
-  { value: '10,500+', label: 'downloads of my Minecraft mods' },
-  { value: '7,000', label: 'users on my live election site around the 2026 midterms' },
+  { value: '97%', label: 'precision and recall on held-out leases for LeaseTrace, my Claude lease checker' },
+  { value: '7,000', label: 'users on my live election-results site around the 2026 midterms' },
+  { value: '10,500+', label: 'downloads of mods I keep current with a Claude Code and MCP pipeline' },
   { value: '~2x', label: "my team's expected sprint velocity at Idemia-NSS, building with Amazon Kiro" },
-  { value: '4+ yrs', label: 'shipping enterprise software at Idemia-NSS' },
 ];
