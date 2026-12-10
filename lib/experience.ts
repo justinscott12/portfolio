@@ -20,18 +20,20 @@ export const experiences: Experience[] = [
     type: 'Remote',
     achievements: [
       /*
-       * ── 2025–2026 achievements go here ──
-       * Add 3–5 bullets above the velocity bullet, each in one sentence shaped
-       * problem → what I built → result, e.g.
-       * '<Problem the team had>: built <what>, which <measurable result>',
-       * Never name clients, projects, internal systems or coworkers.
-       * The homepage shows up to 6 bullets for this role (EXPERIENCE_BULLET_LIMIT in app/page.tsx).
+       * Approved for public use by Justin's employer (Dec 2026), on condition it stays generic:
+       * never name clients, agencies, products, internal systems or coworkers.
+       * Figures come from Justin's own work records; keep them as written.
+       * The homepage shows the first 6 bullets for this role (EXPERIENCE_BULLET_LIMIT in app/page.tsx).
        */
+      'Led the migration of about 1.5 million legacy biometric transactions into a new system in four months, bringing 2019–2026 to 99.85% complete. Every production change ran behind dry runs, confirmed counts and backups, including removing 61,448 records that did not belong',
+      'Found that the legacy source export had been silently cut off at a spreadsheet row limit, with two years missing entirely. A full re-export came to 28.8M rows against 12.6M; without it, about half the older data would never have been migrated',
+      'Raised migration throughput from about 50 to about 300 transactions a minute by moving ingestion to a shared file system with filename-based routing, and cut a database check from about 100 minutes to 22 seconds',
+      'Designed and built barrier-arm and traffic-light control for vehicle lanes in an access-control product: hardware investigation, a relay service, an exit-detection microservice and per-lane queuing, then end-to-end lane testing ahead of a customer site deployment',
+      'Built advanced search for a government biometric records system (PostgreSQL views, date and numeric ranges, wildcard name search), then fixed 15+ customer-reported search defects and added limits to protect database performance',
+      "Built a Kiro hook that reviews the team's merge requests, and a hot-patch script that speeds up dev testing",
       "Deliver about twice my team's expected sprint velocity (15–20 story points per iteration against a baseline of about 8), building daily with Amazon Kiro. Every production change still goes through team review, testing and release",
       'Engineering leadership and senior engineers have pointed to how quickly I adopted AI-assisted development',
       'Ship full-stack features in Angular, Spring Boot and PostgreSQL for enterprise clients in regulated industries',
-      'Cut technical debt ~40% in three months by modernizing legacy Java services and tightening code standards',
-      'Improved application performance ~30% through Spring Boot microservice design, PostgreSQL query tuning, and a reactive Angular frontend',
     ],
   },
   {
