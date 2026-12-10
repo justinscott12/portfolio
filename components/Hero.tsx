@@ -44,16 +44,15 @@ export default function Hero() {
           </h1>
 
           <p className="rise rise-1 mt-2 font-display text-xl font-semibold text-accent-strong dark:text-accent-soft sm:text-2xl">
-            Software engineer · LLM features and agents
+            Software engineer · Evals, agents, MCP
           </p>
 
           <p className="rise rise-2 mt-5 text-xl leading-8 text-ink/80 dark:text-paper/80 sm:text-2xl sm:leading-9">
-            I take a loosely defined problem, build the software that solves it,
-            and{' '}
+            I ship LLM features and agents, and{' '}
             <span className="font-medium text-ink dark:text-paper">
-              measure how often it&apos;s right
+              prove they work with evals
             </span>{' '}
-            before anyone relies on it.
+            before a customer relies on them.
           </p>
 
           <p className="rise rise-3 mt-5 max-w-2xl text-base leading-7 text-ink/60 dark:text-paper/60">

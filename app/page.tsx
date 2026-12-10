@@ -17,7 +17,7 @@ import { getAllSkills } from '@/lib/skills';
 export const metadata: Metadata = {
   title: { absolute: 'Justin Scott — Software Engineer, LLM Features and Agents' },
   description:
-    'I build LLM features and agents and measure how often they are right. LeaseTrace: 97% precision and recall on held-out leases, 0 fabricated citations. 4+ years at Idemia-NSS. Open to forward deployed and AI engineer roles, remote or hybrid.',
+    'I ship LLM features and agents, and prove they work with evals before a customer relies on them. LeaseTrace: 97% precision and recall on held-out leases, 0 fabricated citations. 4+ years at Idemia-NSS. Open to forward deployed and AI engineer roles, remote or hybrid.',
   alternates: { canonical: '/' },
   // OpenGraph/Twitter (incl. og.png + url) inherited from the root layout.
 };
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
  */
 const WORK_STEPS = [
   {
-    title: 'Spec before code',
-    body: "Every task starts as a short written spec: what's in scope, what must not change, and the check that says it's done. The agent works from that, not from a long chat.",
+    title: 'Spec-driven development',
+    body: "Every task starts as a written spec: requirements, what must not change, and the check that says it's done. At work that's Kiro's spec workflow; on my own projects it's a spec file Claude Code works from, not a long chat.",
   },
   {
     title: 'Evals for anything a model decides',
