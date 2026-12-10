@@ -9,7 +9,7 @@ import { prototypes } from './prototypes';
 const LEAD_CASE_STUDY_ID = 'leasetrace';
 
 /** Agents and the tooling that lets agents do real work. */
-const AGENT_SYSTEM_IDS = ['minecraft-mods', 'modrinth-mcp', 'prospector'];
+const AGENT_SYSTEM_IDS = ['prospector', 'modrinth-mcp', 'minecraft-mods'];
 
 /** Shipped products with real users or a measured result. */
 const PRODUCT_IDS = ['us-election-tracker', 'storm-replay'];

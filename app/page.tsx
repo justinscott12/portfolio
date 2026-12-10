@@ -157,7 +157,7 @@ export default function Home() {
             <SectionHeader
               eyebrow="Agent systems"
               title="Agents I've built and the tools they use"
-              subtitle="A release pipeline that keeps my mods current, the MCP server it publishes through, and a lead-finding agent that has to ask me before anything goes out."
+              subtitle="A lead-finding agent that has to ask me before anything goes out, an MCP server in the official registry, and the release pipeline that keeps my mods current."
             />
           </div>
           <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
