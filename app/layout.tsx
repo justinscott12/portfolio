@@ -21,20 +21,20 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   metadataBase: new URL("https://justin-scott.dev"),
   title: {
-    default: "Justin Scott — AI-Native Full-Stack Engineer",
+    default: "Justin Scott — Software Engineer, LLM Features and Agents",
     template: "%s | Justin Scott",
   },
   description:
-    "AI-native full-stack engineer: I ship real products by directing AI coding agents like Claude Code, with the system design, UX judgment, and verification to make them production-grade. 10,000+ mod downloads, 5,000+ users, an open-source MCP server.",
+    "I build LLM features and agents and measure how often they are right. LeaseTrace: 97% precision and recall on held-out leases, 0 fabricated citations. 7,000 users on a live election site, 10,500+ mod downloads. Open to forward deployed and AI engineer roles.",
   keywords: [
     "Justin Scott",
-    "AI-Native Engineer",
+    "Forward Deployed Engineer",
+    "AI Engineer",
+    "LLM Evals",
+    "Agents",
     "Claude Code",
-    "Agentic Engineering",
-    "Context Engineering",
     "System Design",
     "Full-Stack Engineer",
-    "Cursor",
     "Claude",
     "RAG",
     "LangGraph",
@@ -56,23 +56,23 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://justin-scott.dev",
     siteName: "Justin Scott",
-    title: "Justin Scott — AI-Native Full-Stack Engineer",
+    title: "Justin Scott — Software Engineer, LLM Features and Agents",
     description:
-      "I ship real software by directing AI coding agents — with the system design, UX judgment, and verification that make it production-grade.",
+      "I build LLM features and agents and measure how often they are right. Open to forward deployed and AI engineer roles, remote or hybrid.",
     images: [
       {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "Justin Scott — AI-Native Full-Stack Engineer. 10,000+ mod downloads, 5,000+ users, an open-source MCP server.",
+        alt: "Justin Scott, software engineer for LLM features and agents. 97% precision and recall on held-out leases, 7,000 election-site users, 10,500+ mod downloads.",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Justin Scott — AI-Native Full-Stack Engineer",
+    title: "Justin Scott — Software Engineer, LLM Features and Agents",
     description:
-      "I ship real software by directing AI coding agents — with the system design, UX judgment, and verification that make it production-grade.",
+      "I build LLM features and agents and measure how often they are right. Open to forward deployed and AI engineer roles, remote or hybrid.",
     images: ["/og.png"],
   },
   robots: {
@@ -107,7 +107,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Person",
               name: "Justin Scott",
-              jobTitle: "AI-Native Full-Stack Engineer",
+              jobTitle: "Software Engineer",
               email: "jscottwv@gmail.com",
               url: "https://justin-scott.dev",
               address: {
@@ -126,15 +126,21 @@ export default function RootLayout({
                 name: "West Virginia University",
               },
               description:
-                "AI-native full-stack engineer who ships real products by directing AI coding agents like Claude Code, backed by system design, UX, and verification. TypeScript/Next.js, Java/Spring Boot, Python.",
+                "Software engineer who builds LLM features and agents and measures how often they are right. 4+ years at Idemia-NSS. TypeScript, Python, Java.",
             }),
           }}
         />
       </head>
       <body className="font-sans antialiased">
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-md focus:bg-paper-2 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-ink dark:focus:bg-surface dark:focus:text-paper"
+        >
+          Skip to content
+        </a>
         <ScrollReveal />
         <Header />
-        <main className="min-h-screen">{children}</main>
+        <main id="main" className="min-h-screen">{children}</main>
         <Footer />
       </body>
     </html>
