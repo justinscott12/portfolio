@@ -6,6 +6,18 @@ interface ExperienceCardProps {
   limit?: number;
 }
 
+/** A bullet written as "Label: text" gets its label set in bold. */
+function renderAchievement(text: string) {
+  const match = /^([^:]{3,52}):\s([\s\S]+)$/.exec(text);
+  if (!match) return text;
+  return (
+    <>
+      <strong className="font-semibold text-ink dark:text-paper">{match[1]}:</strong>{' '}
+      {match[2]}
+    </>
+  );
+}
+
 export default function ExperienceCard({ experience, limit }: ExperienceCardProps) {
   const bullets = limit
     ? experience.achievements.slice(0, limit)
@@ -41,7 +53,7 @@ export default function ExperienceCard({ experience, limit }: ExperienceCardProp
               className="mt-[0.5rem] h-1 w-1 shrink-0 rounded-full bg-accent/70"
               aria-hidden="true"
             />
-            <span>{achievement}</span>
+            <span>{renderAchievement(achievement)}</span>
           </li>
         ))}
       </ul>

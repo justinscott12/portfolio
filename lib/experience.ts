@@ -24,16 +24,19 @@ export const experiences: Experience[] = [
        * never name clients, agencies, products, internal systems or coworkers.
        * A disclosure review (Dec 2026) removed exact counts, date ranges, deletions, the customer's
        * legacy-data failure and product-identifying detail. Keep multipliers and methods only.
+       * Style: 'Bold label: scope and result' (ExperienceCard bolds the text before the first colon).
        * The homepage shows the first 6 bullets for this role (EXPERIENCE_BULLET_LIMIT in app/page.tsx).
        */
-      'Led a migration of over a million legacy records to a new platform in four months. Every production change ran behind dry runs, reconciled counts and backups',
-      'Found that the source data export had been silently truncated and drove a full re-export, recovering a large share of historical data that would otherwise never have been migrated',
-      'Raised migration throughput about 6x by redesigning ingestion, and cut a key database check from over an hour to seconds',
-      "Deliver about twice my team's expected sprint output, building daily with Amazon Kiro, including a Kiro hook that reviews the team's merge requests. Every change still goes through team review, testing and release",
-      'Built hardware-integrated control services (relay control, event-driven microservices, queuing) for a physical access-control product, and ran end-to-end testing before a customer deployment',
-      'Built advanced search (PostgreSQL views, range and wildcard queries) for a large identity-records platform, worked through customer-reported defects and hardened it against costly queries',
-      'Engineering leadership and senior engineers have pointed to how quickly I adopted AI-assisted development',
-      'Ship full-stack features in Angular, Spring Boot and PostgreSQL for enterprise clients in regulated industries',
+      'Led a legacy data migration end to end: Owned the move of over a million legacy records into a new platform, from ingest and bad-data cleanup to fixing the tooling and process problems along the way, reaching near-full completion in four months',
+      'Closed a source-data gap: Caught incomplete source data during validation and drove a full re-export that substantially expanded the historical data available to migrate',
+      'Scaled ingestion about 6x: Redesigned the ingestion path to raise migration throughput about 6x, and cut a key database check from over an hour to seconds',
+      "Partnered across teams and with program management: Brought scope and policy questions to the people who owned them, with the data they needed to decide, and helped another team diagnose a recurring workflow failure, handing over the root cause and the fix",
+      "Delivered with AI-assisted development: Deliver about twice my team's expected sprint output building daily with Amazon Kiro, and built a Kiro hook that reviews the team's merge requests. Every change still goes through team review, testing and release",
+      'Built hardware-integrated services: Designed event-driven microservices that drive physical devices, from the hardware investigation through end-to-end testing before a customer deployment',
+      "Ran production changes safely: Put every production change behind dry runs, reconciled counts, test cases first and backups; added automatic safeguards that pause the migration to protect live systems; and wrote the runbooks and handoff that let a teammate keep it running while I was out",
+      'Built search for a large records platform: Built advanced search (PostgreSQL views, range and wildcard queries) end to end, resolved customer-reported issues and tuned query performance',
+      'Led production investigations: Traced production issues across performance, correctness and workflow reliability to their root causes',
+      'Recognized for AI adoption: Engineering leadership and senior engineers have pointed to how quickly I adopted AI-assisted development',
     ],
   },
   {
@@ -45,9 +48,11 @@ export const experiences: Experience[] = [
     location: 'Morgantown, WV',
     type: 'Onsite',
     achievements: [
-      'Two-year internship alongside my last two years at West Virginia University, which turned into a full-time role',
-      'Rebuilt the Jenkins CI/CD pipeline as modular, reusable stages, cutting build, test and deploy time by about 70% and making new pipelines quicker to set up',
-      'Updated cross-platform mobile apps to current Android and iOS SDKs, including the biometric capture SDK, and set up local builds for both platforms',
+      'Interned for two years alongside school: Worked through my last two years at West Virginia University, which turned into a full-time role',
+      'Rebuilt the CI/CD pipeline: Rebuilt the Jenkins pipeline as modular, reusable stages, cutting build, test and deploy time by about 70% and making new pipelines quicker to set up',
+      'Integrated peripheral hardware: Brought physical devices into the platform, and built the REST APIs and persistence layer to manage them',
+      'Modernized the mobile apps: Updated cross-platform mobile apps to current Android and iOS SDKs, including a vendor capture SDK, and set up local builds for both platforms',
+      'Strengthened security and accessibility: Cleaned up dependency risk, improved how credentials are handled, and shipped accessibility fixes in the Angular UI',
     ],
   },
   {
@@ -59,9 +64,9 @@ export const experiences: Experience[] = [
     location: 'Washington, PA',
     type: 'Hybrid',
     achievements: [
-      'Wrote Terraform for AWS that cut the time to stand up a new environment roughly in half',
-      'Built GitLab CI/CD pipelines that deliver automatically to staging and production',
-      'Wrote an MkDocs knowledge base of code patterns and runbooks for onboarding new contributors',
+      'Automated infrastructure: Wrote Terraform for AWS that cut the time to stand up a new environment roughly in half',
+      'Built continuous delivery: Set up GitLab CI/CD pipelines that deploy automatically to staging and production',
+      'Documented for new contributors: Wrote an MkDocs knowledge base of code patterns and runbooks for onboarding',
     ],
   },
 ];
