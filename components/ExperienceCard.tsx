@@ -8,7 +8,7 @@ interface ExperienceCardProps {
 
 /** A bullet written as "Label: text" gets its label set in bold. */
 function renderAchievement(text: string) {
-  const match = /^([^:]{3,52}):\s([\s\S]+)$/.exec(text);
+  const match = /^([^:]{3,70}):\s([\s\S]+)$/.exec(text);
   if (!match) return text;
   return (
     <>
