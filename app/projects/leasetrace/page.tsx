@@ -145,7 +145,8 @@ export default function LeaseTraceCaseStudyPage() {
       </P>
       <P>
         The runs store the extracted facts, so when I change a rule I can re-score every past run for free.
-        That turned two bugs from the first eval run into quick fixes. A lease that rolls over to
+        That turned two bugs from the first eval run on the tuning leases (not the held-out ones) into quick
+        fixes. A lease that rolls over to
         month-to-month with 10 days&apos; notice was missed because the rule skipped all fixed-term leases,
         and a manager named without an address was softened to &ldquo;needs review&rdquo; when the law
         treats it as a missing disclosure. In both cases the model had extracted the facts correctly, and the
@@ -216,6 +217,12 @@ export default function LeaseTraceCaseStudyPage() {
           className="btn btn-secondary"
         >
           See the evals
+        </a>
+        <a
+          href="https://github.com/justinscott12/leasetrace"
+          className="btn btn-secondary"
+        >
+          Read the code
         </a>
         <Link
           href="/projects"

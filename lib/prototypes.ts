@@ -9,6 +9,8 @@ export interface Prototype {
   githubLink?: string;
   /** Label for `link` (default "Visit site"). */
   linkLabel?: string;
+  /** Set when `link` is a recorded replay, so no "Live" badge shows. */
+  notLive?: boolean;
   /** Optional screenshot (16:9 WebP in /public/projects). Most prototypes have no live site. */
   image?: string;
   imageAlt?: string;
@@ -31,7 +33,7 @@ export const prototypes: Prototype[] = [
   {
     id: 'prospector',
     title: 'Prospector',
-    proof: '39 tests · 18 eval drafts, none citing a defect that was not there',
+    proof: '39 tests · 0 fabricated claims in 18 eval drafts',
     description:
       'A LangGraph agent that finds local businesses with weak websites, audits each site in a headless browser, ranks the leads and drafts outreach. It stops for my approval on the shortlist and on every draft, and it has no send tool.',
     fde: {
@@ -42,11 +44,12 @@ export const prototypes: Prototype[] = [
       checked:
         'A fixture web of 20 invented businesses with planted defects. Code checks every citation and a second model checks each claim against its finding.',
       result:
-        'Every check at 100% precision and recall on the fixture web; 18 drafts, none citing a defect that was not there.',
+        'On the fixture web every check scored 100% precision and recall, and the exact ground-truth check found 0 fabricated claims in 18 drafts. A stricter second model flagged 1 claim that was actually true; I count it, so the reported rate is 6%.',
     },
     techStack: ['LangGraph', 'Python', 'Claude', 'Playwright', 'SQLite checkpoints', 'Evals'],
     link: 'https://justinscott12.github.io/prospector/',
     linkLabel: 'Watch a recorded run',
+    notLive: true,
     githubLink: 'https://github.com/justinscott12/prospector',
     kicker: 'LangGraph agent',
     featured: true,

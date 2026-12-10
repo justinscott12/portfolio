@@ -7,6 +7,8 @@ export interface Project {
   githubLink?: string;
   /** Label for `link` (default "Visit site"). */
   linkLabel?: string;
+  /** Set when `link` is not a live product (a recorded replay, a store profile), so no "Live" badge shows. */
+  notLive?: boolean;
   /** Internal case-study page, e.g. "/projects/us-election-tracker". */
   caseStudy?: string;
   /** Screenshot in /public/projects (16:9 WebP). Omit for repos with no live site. */
@@ -107,7 +109,7 @@ export const projects: Project[] = [
       result: 'About 7,000 users in the 30 days around the midterms, 1m 30s average engagement.',
     },
     techStack: ['Next.js', 'TypeScript', 'Interactive SVG maps', 'Prediction-market odds', 'Census & BLS data', 'Netlify'],
-    // link: 'https://us-election-tracker.com', — restore once the site is back up (Netlify credits reset Dec 21)
+    link: 'https://us-election-tracker.com',
     image: '/projects/us-election-tracker.webp',
     imageAlt: 'US Election Tracker live results the day after the 2026 midterms: Senate seats won, control odds, poll closings and called races',
     featured: true,
@@ -127,8 +129,9 @@ export const projects: Project[] = [
       result: '10,500+ downloads across four mods, each kept current with new releases.',
     },
     techStack: ['Claude Code skill', 'MCP', 'Java', 'Fabric', 'Mixins', 'Gradle'],
-    link: 'https://modrinth.com/mod/advancement-tracker',
-    linkLabel: 'View on Modrinth',
+    link: 'https://modrinth.com/user/Froz3nKill3r69',
+    linkLabel: 'See all four on Modrinth',
+    notLive: true,
     kicker: 'Claude Code · MCP · Fabric',
     featured: true,
   },

@@ -27,7 +27,7 @@ function ArrowUpRight() {
 
 export default function ProjectCard({ project, priority = false }: ProjectCardProps) {
   const tags = project.techStack.slice(0, 6);
-  const isLive = Boolean(project.link);
+  const isLive = Boolean(project.link) && !project.notLive;
 
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line-light bg-paper-2 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-accent/60 hover:shadow-xl hover:shadow-black/5 dark:border-line dark:bg-surface dark:hover:shadow-black/30">
