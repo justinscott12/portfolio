@@ -48,11 +48,11 @@ export default function Hero() {
           </p>
 
           <p className="rise rise-2 mt-5 text-xl leading-8 text-ink/80 dark:text-paper/80 sm:text-2xl sm:leading-9">
-            I ship LLM features and agents, and{' '}
+            I build backend systems and{' '}
             <span className="font-medium text-ink dark:text-paper">
-              test how often they&apos;re right
-            </span>{' '}
-            before a customer relies on them.
+              the LLM features that run on them
+            </span>
+            .
           </p>
 
           <p className="rise rise-3 mt-5 max-w-2xl text-base leading-7 text-ink/60 dark:text-paper/60">
