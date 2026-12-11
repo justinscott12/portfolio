@@ -50,7 +50,7 @@ export default function Hero() {
           <p className="rise rise-2 mt-5 text-xl leading-8 text-ink/80 dark:text-paper/80 sm:text-2xl sm:leading-9">
             I ship LLM features and agents, and{' '}
             <span className="font-medium text-ink dark:text-paper">
-              prove they work with evals
+              test how often they&apos;re right
             </span>{' '}
             before a customer relies on them.
           </p>

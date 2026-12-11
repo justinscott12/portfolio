@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s | Justin Scott",
   },
   description:
-    "I ship LLM features and agents, and prove they work with evals before a customer relies on them. LeaseTrace: 97% precision and recall on 13 held-out leases, 0 fabricated citations. About 7,000 users on an election-results site around the 2026 midterms, 10,500+ mod downloads.",
+    "I ship LLM features and agents, and test how often they're right before a customer relies on them. LeaseTrace: 97% precision and recall on 13 held-out leases, 0 fabricated citations. About 7,000 users on an election-results site around the 2026 midterms, 10,500+ mod downloads.",
   keywords: [
     "Justin Scott",
     "AI Engineer",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     siteName: "Justin Scott",
     title: "Justin Scott — Software Engineer",
     description:
-      "I ship LLM features and agents, and prove they work with evals before a customer relies on them.",
+      "I ship LLM features and agents, and test how often they're right before a customer relies on them.",
     images: [
       {
         url: "/og.png",
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Justin Scott — Software Engineer",
     description:
-      "I ship LLM features and agents, and prove they work with evals before a customer relies on them.",
+      "I ship LLM features and agents, and test how often they're right before a customer relies on them.",
     images: ["/og.png"],
   },
   robots: {
@@ -125,7 +125,7 @@ export default function RootLayout({
                 name: "West Virginia University",
               },
               description:
-                "Software engineer who ships LLM features and agents and proves they work with evals. 4+ years at Idemia-NSS. TypeScript and Python.",
+                "Software engineer who ships LLM features and agents and tests how often they're right before they ship. 4+ years at Idemia-NSS. TypeScript and Python.",
             }),
           }}
         />
