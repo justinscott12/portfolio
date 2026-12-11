@@ -24,7 +24,7 @@ export interface Prototype {
 }
 
 /*
- * Prospector figures from workspace/prospector docs/PROGRESS.md (Nov 2, 2026): 39 tests; full 20-site
+ * Prospector figures from workspace/prospector docs/PROGRESS.md (Nov 2, 2026): 39 tests (40 since Dec 10); full 20-site
  * fixture draft eval: 18 drafts, 0 citing a defect that wasn't planted (the independent auditor
  * flagged 1 true claim, so the reported fabrication rate there is 6%). Public since Dec 10, 2026:
  * github.com/justinscott12/prospector, replay at justinscott12.github.io/prospector.
@@ -33,7 +33,7 @@ export const prototypes: Prototype[] = [
   {
     id: 'prospector',
     title: 'Prospector',
-    proof: '39 tests · 0 fabricated claims in 18 eval drafts',
+    proof: '40 tests · 0 fabricated claims in 18 eval drafts',
     description:
       'A LangGraph agent that finds local businesses with weak websites, audits each site in a headless browser, ranks the leads and drafts outreach. It stops for my approval on the shortlist and on every draft, and it has no send tool.',
     fde: {
@@ -44,7 +44,7 @@ export const prototypes: Prototype[] = [
       checked:
         'A fixture web of 20 invented businesses with planted defects. Code checks every citation and a second model checks each claim against its finding.',
       result:
-        'On the fixture web every check scored 100% precision and recall, and the exact ground-truth check found 0 fabricated claims in 18 drafts. A stricter second model flagged 1 claim that was actually true; I count it, so the reported rate is 6%.',
+        'On the fixture web every check scored 100% precision and recall, and the exact ground-truth check found 0 fabricated claims in 18 drafts. A second model auditor disputed 1 claim that was actually true; I count it anyway, so the reported rate is 6%.',
     },
     techStack: ['LangGraph', 'Python', 'Claude', 'Playwright', 'SQLite checkpoints', 'Evals'],
     link: 'https://justinscott12.github.io/prospector/',

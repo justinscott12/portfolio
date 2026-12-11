@@ -48,7 +48,7 @@ export const projects: Project[] = [
   {
     id: 'leasetrace',
     title: 'LeaseTrace',
-    proof: '0 fabricated citations across 39 eval runs, about $0.07 an audit',
+    proof: '0 fabricated citations across 39 eval runs, about $0.07 an audit with caching',
     description:
       'Checks a Florida residential lease against the landlord-tenant statute, clause by clause. Claude extracts facts with a quote for each; rules I wrote from the statute decide what is illegal, so every finding links to the lease text and the exact subsection. Measured on 13 held-out leases, with recorded audits that replay for free.',
     fde: {
@@ -59,7 +59,7 @@ export const projects: Project[] = [
       checked:
         'Labeled leases split into tuning and held-out sets, each run three times. When the easy set hit 100%, I wrote a harder one.',
       result:
-        '97% precision and recall on 13 held-out leases (92.9% on the hard set), 0 fabricated citations, about $0.07 an audit.',
+        '97% precision and recall on 13 held-out leases (92.9% on the hard set), 0 fabricated citations, about $0.07 an audit with prompt caching.',
     },
     techStack: ['Claude API', 'Structured outputs', 'TypeScript', 'Evals', 'React', 'GitHub Pages'],
     link: 'https://justinscott12.github.io/leasetrace/',

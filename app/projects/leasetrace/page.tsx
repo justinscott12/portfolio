@@ -29,7 +29,7 @@ const SITE = 'https://justinscott12.github.io/leasetrace/';
 const STATS = [
   { value: '97%', label: 'precision and recall on 13 held-out leases' },
   { value: '0', label: 'fabricated citations in 39 held-out runs' },
-  { value: '$0.07', label: 'per audit on Claude Opus 5.5' },
+  { value: '$0.07', label: 'per audit on Claude Opus 5.5, with prompt caching' },
   { value: '$0', label: 'cost to me per visitor' },
 ];
 
@@ -138,8 +138,9 @@ export default function LeaseTraceCaseStudyPage() {
       <H2>How I checked it works</H2>
       <H3>A labeled test set, split before tuning</H3>
       <P>
-        I wrote 22 fictional Florida leases with labels for every problem in them, plus 35 compliant clauses
-        built to look like violations, and split them into tuning and held-out sets. A finding only counts if
+        I designed a set of 22 fictional Florida leases, and Claude drafted them with labels for every problem
+        in them, plus 35 compliant clauses built to look like violations. I set the labeling policy for the gray
+        areas of the statute, and split the leases into tuning and held-out sets. A finding only counts if
         it names the right rule, the right subsection, overlaps the right clause and has the right severity.
         Each lease runs three times, so run-to-run variation shows up as a number too.
       </P>
