@@ -36,7 +36,6 @@ export const metadata: Metadata = {
     "Software Engineer",
     "Full-Stack Engineer",
     "Claude",
-    "RAG",
     "LangGraph",
     "MCP",
     "Next.js",

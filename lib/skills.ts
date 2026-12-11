@@ -17,7 +17,6 @@ export const skills: SkillCategory[] = [
       'MCP server development',
       'Claude Code (skills, subagents, hooks)',
       'Amazon Kiro (spec-driven development)',
-      'RAG',
     ],
   },
   {
@@ -50,7 +49,7 @@ export const skills: SkillCategory[] = [
   },
   {
     category: 'Data',
-    skills: ['PostgreSQL', 'SQLite', 'pgvector', 'Redis', 'Pinecone'],
+    skills: ['PostgreSQL', 'SQLite', 'Redis'],
   },
   {
     category: 'Cloud & DevOps',

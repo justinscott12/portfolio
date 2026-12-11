@@ -167,15 +167,6 @@ export const projects: Project[] = [
     imageAlt: 'Avery Light FX — Halloween light show site with show hours and the FM station for music',
     featured: true,
   },
-  {
-    id: 'dungeonhelper',
-    title: 'DungeonHelper',
-    description:
-      'RAG assistant for Destiny 2 dungeon mechanics: OpenAI embeddings and Pinecone retrieval, streaming Claude answers, Zod validation, rate limiting and response caching.',
-    techStack: ['RAG', 'OpenAI', 'Pinecone', 'Claude', 'Next.js', 'TypeScript'],
-    kicker: 'RAG assistant',
-    featured: false,
-  },
 ];
 
 export function getFeaturedProjects(): Project[] {
