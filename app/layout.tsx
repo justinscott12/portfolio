@@ -21,11 +21,11 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   metadataBase: new URL("https://justin-scott.dev"),
   title: {
-    default: "Justin Scott — AI Engineer",
+    default: "Justin Scott — Software Engineer",
     template: "%s | Justin Scott",
   },
   description:
-    "I ship LLM features and agents, and prove they work with evals before a customer relies on them. LeaseTrace: 97% precision and recall on 13 held-out leases, 0 fabricated citations. about 7,000 users on an election-results site around the 2026 midterms, 10,500+ mod downloads.",
+    "I ship LLM features and agents, and prove they work with evals before a customer relies on them. LeaseTrace: 97% precision and recall on 13 held-out leases, 0 fabricated citations. About 7,000 users on an election-results site around the 2026 midterms, 10,500+ mod downloads.",
   keywords: [
     "Justin Scott",
     "AI Engineer",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://justin-scott.dev",
     siteName: "Justin Scott",
-    title: "Justin Scott — AI Engineer",
+    title: "Justin Scott — Software Engineer",
     description:
       "I ship LLM features and agents, and prove they work with evals before a customer relies on them.",
     images: [
@@ -63,13 +63,13 @@ export const metadata: Metadata = {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "Justin Scott, AI engineer who ships LLM features and agents. 97% precision and recall on 13 held-out leases, 7,000 election-site users, 10,500+ mod downloads.",
+        alt: "Justin Scott, software engineer who ships LLM features and agents. 97% precision and recall on 13 held-out leases, 7,000 election-site users, 10,500+ mod downloads.",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Justin Scott — AI Engineer",
+    title: "Justin Scott — Software Engineer",
     description:
       "I ship LLM features and agents, and prove they work with evals before a customer relies on them.",
     images: ["/og.png"],
@@ -106,7 +106,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Person",
               name: "Justin Scott",
-              jobTitle: "AI Engineer",
+              jobTitle: "Software Engineer",
               email: "jscottwv@gmail.com",
               url: "https://justin-scott.dev",
               address: {
@@ -125,7 +125,7 @@ export default function RootLayout({
                 name: "West Virginia University",
               },
               description:
-                "AI engineer who ships LLM features and agents and proves they work with evals. 4+ years at Idemia-NSS. TypeScript and Python.",
+                "Software engineer who ships LLM features and agents and proves they work with evals. 4+ years at Idemia-NSS. TypeScript and Python.",
             }),
           }}
         />

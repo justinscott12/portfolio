@@ -44,7 +44,7 @@ export default function Hero() {
           </h1>
 
           <p className="rise rise-1 mt-2 font-display text-xl font-semibold text-accent-strong dark:text-accent-soft sm:text-2xl">
-            AI Engineer
+            Software Engineer
           </p>
 
           <p className="rise rise-2 mt-5 text-xl leading-8 text-ink/80 dark:text-paper/80 sm:text-2xl sm:leading-9">

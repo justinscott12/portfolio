@@ -15,7 +15,7 @@ import { getAllEducation } from '@/lib/education';
 import { getAllSkills } from '@/lib/skills';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Justin Scott — AI Engineer' },
+  title: { absolute: 'Justin Scott — Software Engineer' },
   description:
     'I ship LLM features and agents, and prove they work with evals before a customer relies on them. LeaseTrace: 97% precision and recall on 13 held-out leases, 0 fabricated citations. 4+ years at Idemia-NSS.',
   alternates: { canonical: '/' },
